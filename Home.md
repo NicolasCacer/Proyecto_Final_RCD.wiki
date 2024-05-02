@@ -1,3 +1,5 @@
+# __Proyecto Final: Redes y Comunicación de Datos 2024-1__
+
 ## Objetivo
 Este proyecto final busca que el estudiante ponga en práctica todos los conceptos adquiridos durante la asignatura y fortalezca sus habilidadesde resolución de problemase investigación,configuración e implementación de redesde área hogar, oficinay empresarialutilizandoel simulador de redes Cisco Packet Tracer.
 
@@ -9,6 +11,10 @@ Se debe realizar el subneteo de redes con el fin de aprovechar al máximo los bl
 
 ## Resultados y análisis
 Se debe realizar la verificación del cumplimiento de cada requisito, y además de registrar los problemas encontrados, proponer e implementar soluciones que permitan abordar la situación enfrentada.
+
+## Video explicativo
+
+En el siguiente [link](www.youtube.com) se encontrá el video que resume el desarrollo del proyecto final
 
 ## Referencias
 > [1] ref 1  
