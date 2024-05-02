@@ -13,11 +13,12 @@ Para cumplir con el diseño estructurado se deben cumplir los siguientes items d
 > Tabla 1. Asignaciones de VLANs  
 > |Puertos                 |Asignación              |Nodos Finales                                     |
 > |------------------------|------------------------|--------------------------------------------------|
+> |Fa 0/2-6, Gig 0/1-2     |VLAN 99: Nativa         |N/A                                               |
 > |Fa 0/7-10; Wireless NIC |VLAN 20: Guest          |PC_1, PC_2, Wireless Patient2, Smartphone_Patient1|
 > |Fa 0/11-25; Wireless NIC|VLAN 50: Internal       |PC_2,PC_4,Wireless Host_Doctor                    |
 > |Fa 0/16-20              |VLAN 55: Server, Printer|DHCP_Server, Printer0                             |
 > |Fa 0/21-24              |VLAN 60: VOIPIP         |Iphone0                                           |
-> |Fa 0/2-6, Gig 0/1-2     |VLAN 99: Nativa         |N/A                                               |
+
 
 4. Evalúar  y  configurar los  protocolos  requeridos  para  la  comunicación  intra  e  inter  VLANs en  la  Intranet HOSPITAL y el protocolo de enrutamiento en las interfaces de red que se requieran para interconexión de las LANs que conforman la topología de red propuesta.
 5. Todos los usuarios, de todas las redes (i.e., “Hospital”, “SOHO”), deben tener acceso a la página web personalizada alojada en el Servidor Web. Las conexiones HTTP se deben realizar desde el puerto 80 y el nombre de dominio será gestionado por el servidor DNS. Este nombre debe tener el siguiente enlace `www.dan.net`
