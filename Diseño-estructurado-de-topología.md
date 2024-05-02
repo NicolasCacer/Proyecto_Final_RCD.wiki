@@ -1,6 +1,6 @@
 La topología que se propuso para perimitir el monitoreo remoto de la temperatura en tiempo real fue el siguiente:
 
-Figura 1. Topología de red propuesta  
+> Figura 1. Topología de red propuesta  
 
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/4a963c2b-e6ec-4370-b821-d692991f92cf)
 
