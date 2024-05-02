@@ -14,7 +14,7 @@ Se debe realizar la verificación del cumplimiento de cada requisito, y además 
 
 ## Video explicativo
 
-En el siguiente [link](www.youtube.com) se encontrá el video que resume el desarrollo del proyecto final
+En el siguiente [link](https://www.youtube.com/) se encontrá el video que resume el desarrollo del proyecto final
 
 ## Referencias
 > [1] ref 1  
