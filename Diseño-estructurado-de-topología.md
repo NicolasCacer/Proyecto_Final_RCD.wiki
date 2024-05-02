@@ -26,23 +26,24 @@ Para cumplir con el diseño estructurado se deben cumplir los siguientes items d
 8. Si se requiere  algún  servicio  adicional  para  el  funcionamiento  correcto  de  la topología  de  red,  presentar  y justificar el servicio requerido
 9. Documentar las configuraciones de todos los dispositivos de red en un archivo .txt y construya la tabla de direccionamiento de toda la topología de red.
 
-Tabla 2. Bloques de red y VLANs
+> Tabla 2. Bloques de red y VLANs  
 
-|Red              |Bloque de red  |
-|-----------------|---------------|
-|LAN Servers      |209.174.54.0/24|
-|Intranet Hospital| 172.19.0.0/16 |
-|ISP_Claro        |161.130.4.0/24 |
-|ISP_SOHO         |192.171.0.0/16 |
-|ISP_Movis        |200.190.3.0/24 |
+> |Red              |Bloque de red  |
+> |-----------------|---------------|
+> |LAN Servers      |209.174.54.0/24|
+> |Intranet Hospital| 172.19.0.0/16 |
+> |ISP_Claro        |161.130.4.0/24 |
+> |ISP_SOHO         |192.171.0.0/16 |
+> |ISP_Movis        |200.190.3.0/24 |
 
-|VLANs Hospital |ID|
-|---------------|--|
-|Guests         |20|
-|Internal       |50|
-|Server, Printer|55|
-|VOIP           |60|
-|Nativa         |99|
+> Tabla 3. Configuración VLANs Intranet Hospital
+> |VLANs Hospital |ID|
+> |---------------|--|
+> |Guests         |20|
+> |Internal       |50|
+> |Server, Printer|55|
+> |VOIP           |60|
+> |Nativa         |99|
 
 
 
