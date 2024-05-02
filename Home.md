@@ -1,1 +1,16 @@
-Welcome to the Proyecto_Final_RCD wiki!
+## Objetivo
+Este proyecto final busca que el estudiante ponga en práctica todos los conceptos adquiridos durante la asignatura y fortalezca sus habilidadesde resolución de problemase investigación,configuración e implementación de redesde área hogar, oficinay empresarialutilizandoel simulador de redes Cisco Packet Tracer.
+
+## Procedimiento
+Se requiere configurar e implementar la topología de red propuesta para llevar control de registros de temperatura mediante una aplicación en tiempo real. La topología de red debe estar en capacidad de satisfacer uno requerimientos mínimos.
+
+## Diseño estructurado
+Se debe realizar el subneteo de redes con el fin de aprovechar al máximo los bloques de red, y para generar las tablas de direccionamiento que permitirán ubicar facilmente la información IP de cada dispositivo de cara red.
+
+## Resultados y análisis
+Se debe realizar la verificación del cumplimiento de cada requisito, y además de registrar los problemas encontrados, proponer e implementar soluciones que permitan abordar la situación enfrentada.
+
+## Referencias
+> [1] ref 1  
+[2] ref 2  
+[3] ref 3
