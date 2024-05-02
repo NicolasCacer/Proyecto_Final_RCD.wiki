@@ -1,1 +1,1 @@
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/5e14abdd-c817-4780-bf78-93b109e35940)
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/4a963c2b-e6ec-4370-b821-d692991f92cf)
