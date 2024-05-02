@@ -5,7 +5,7 @@ A continuacion se muestra la configuración de todos los dispositivos que partic
 ```
 enable
 configure terminal
-hostname SW3
+hostname SW1
 enable secret cisco
 line console 0
 password cisco
@@ -13,9 +13,9 @@ login
 logging synchronous
 exit
 no ip domain-lookup
-banner motd # Bienvenido al SW3 !!! #
+banner motd # Bienvenido al SW1 !!! #
 username Admin password cisco
-ip domain-name sw3.com
+ip domain-name sw1.com
 crypto key generate rsa
 1024
 line vty 0 15
@@ -25,17 +25,17 @@ login local
 exit
 ip ssh version 2
 spanning-tree mode rapid-pvst
-spanning-tree vlan 1-99 root primary
+spanning-tree vlan 1-99 root secondary
 interface range fastEthernet 0/7-24
 spanning-tree portfast
 spanning-tree bpduguard enable
 exit
 vlan 20
-name Estudiantes
-vlan 35
-name Biblioteca
+name Guests
+vlan 50
+name Internal
 vlan 40
-name Profesores
+name Server
 vlan 55
 name Servico tecnico
 vlan 99
