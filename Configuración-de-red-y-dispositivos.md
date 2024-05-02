@@ -34,29 +34,29 @@ vlan 20
 name Guests
 vlan 50
 name Internal
-vlan 40
-name Server
 vlan 55
-name Servico tecnico
+name Server, Printer
+vlan 60
+name VOIPIP
 vlan 99
 name Nativa
 exit
 interface vlan 20
 no shutdown
 exit
-interface vlan 35
-no shutdown
-exit
-interface vlan 40
+interface vlan 50
 no shutdown
 exit
 interface vlan 55
 no shutdown
 exit
-interface vlan 99
-ip address 129.14.25.4 255.255.255.0
+interface vlan 60
+no shutdown
 exit
-ip default-gateway 129.14.25.1
+interface vlan 99
+ip address 172.19.0.4 255.255.255.0
+exit
+ip default-gateway 172.19.0.1
 interface range fastEthernet 0/2-6
 switchport mode trunk
 switchport trunk native vlan 99
@@ -67,19 +67,19 @@ switchport trunk native vlan 99
 exit
 interface range fastEthernet 0/7-10
 switchport mode access
-switchport access vlan 35
+switchport access vlan 20
 exit
 interface range fastEthernet 0/11-15
 switchport mode access
-switchport access vlan 20
+switchport access vlan 50
 exit
 interface range fastEthernet 0/16-20
 switchport mode access
-switchport access vlan 40
+switchport access vlan 55
 exit
 interface range fastEthernet 0/21-24
 switchport mode access
-switchport access vlan 55
+switchport access vlan 60
 end
 write memory
 !
