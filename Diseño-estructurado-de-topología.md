@@ -36,7 +36,7 @@ Tabla 2. Bloques de red y VLANs
 |ISP_SOHO         |192.171.0.0/16 |
 |ISP_Movis        |200.190.3.0/24 |
 
-|VLAN           |ID|
+|VLANs Hospital |ID|
 |---------------|--|
 |Guests         |20|
 |Internal       |50|
