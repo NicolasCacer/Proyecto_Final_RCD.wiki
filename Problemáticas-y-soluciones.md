@@ -1,0 +1,1 @@
+se deben explicar los problemas y como se abordaron
