@@ -36,6 +36,7 @@ Para cumplir con el diseño estructurado se deben cumplir los siguientes items d
 > |ISP_Claro        |161.130.4.0/24 |
 > |ISP_SOHO         |192.171.0.0/16 |
 > |ISP_Movis        |200.190.3.0/24 |
+> |
 
 > Tabla 3. Configuración VLANs Intranet Hospital
 > |VLANs Hospital |ID|
