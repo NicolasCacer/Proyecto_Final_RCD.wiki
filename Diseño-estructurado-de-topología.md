@@ -19,7 +19,6 @@ Para cumplir con el diseño estructurado se deben cumplir los siguientes items d
 > |Fa 0/16-20              |VLAN 55: Server, Printer|DHCP_Server, Printer0                             |
 > |Fa 0/21-24              |VLAN 60: VOIPIP         |Iphone0                                           |
 
-
 4. Evalúar  y  configurar los  protocolos  requeridos  para  la  comunicación  intra  e  inter  VLANs en  la  Intranet HOSPITAL y el protocolo de enrutamiento en las interfaces de red que se requieran para interconexión de las LANs que conforman la topología de red propuesta.
 5. Todos los usuarios, de todas las redes (i.e., “Hospital”, “SOHO”), deben tener acceso a la página web personalizada alojada en el Servidor Web. Las conexiones HTTP se deben realizar desde el puerto 80 y el nombre de dominio será gestionado por el servidor DNS. Este nombre debe tener el siguiente enlace `www.dan.net`
 6. Los  nodos  terminales,  tipo  smartphone  y  Laptop,  deben  tener  también  acceso  a  la  interfaz  gráfica  de gestión de los dispositivos de Internet de las Cosas que se incluyen en la red SOHO. 
@@ -64,29 +63,40 @@ Para la redes se propone utilizar la cantidad de usuarios que se muestran a cont
 |Internet links            |2       |
 
 1. Convertir el número de hosts deseados de decimal a binario  
-$1024_{10}$ = $10000000000_{2}$ (11 bits)  
+$2046_{10}$ = $11111111110_{2}$ (11 bits)  
+$1022_{10}$ = $1111111110_{2}$ (10 bits)  
 $254_{10} = 11111110_{2}$ (8 bits)
+$2_{10}$ = $10_{2}$ (2 bits)  
 
 2. Reservar 0's en la mascara de subred  
-Subnet 1024 hosts: 11111111.11111111.11111000.00000000 (255.255.248.0)  
- Subnet 254 hosts: 11111111.11111111.11111111.00000000 (255.255.255.0)
+Subnet 2046 usuarios: 11111111.11111111.11111000.00000000 (255.255.248.0)
+Subnet 1024 usuarios: 11111111.11111111.11111100.00000000 (255.255.252.0)  
+ Subnet 254 usuarios: 11111111.11111111.11111111.00000000 (255.255.255.0)
+   Subnet 2 usuarios: 11111111.11111111.11111111.11111100 (255.255.255.252)
 
 3. Calcular Incremento  
-1024 hosts: 11111111.11111111.11111000.00000000 (8 en el tercer octeto)  
- 254 hosts: 11111111.11111111.11111111.00000000 (1 en el tercer octeto)
+2046 usuarios: 11111111.11111111.11111000.00000000 (8 en el tercer octeto)
+1022 usuarios: 11111111.11111111.11111100.00000000 (4 en el tercer octeto)  
+ 254 usuarios: 11111111.11111111.11111111.00000000 (1 en el tercer octeto)
+   2 usuarios: 11111111.11111111.11111111.11111100 (4 en el cuarto octeto)
 
 4. Capacidad de usuarios  
-Subnet para 1024 hosts: $2^{11} - 2 = 2046$  
- Subnet para 254 hosts: $2^{8} - 2 = 254$
+Subnet para 2046 hosts: $2^{11} - 2 = 2046$  
+Subnet para 1022 hosts: $2^{10} - 2 = 1022$  
+ Subnet para 254 hosts: $ 2^{8} - 2 = 254$
+   Subnet para 2 hosts: $ 2^{2} - 2 = 2$
 
 5. Calcular rango de red  
 
-|Red                      |Subnet       |Rango Bloque               |  Broadcast  |Usuarios disponibles|
-|-------------------------|-------------|---------------------------|-------------|--------------------|
-|VLAN 20: Estudiantes     |255.255.248.0|129.14.0.0 - 129.14.7.255  |129.14.7.255 |2046                |
-|VLAN 35: Biblioteca      |255.255.248.0|129.14.8.0 - 129.14.15.255 |129.14.15.255|2046                |
-|VLAN 40: Profesores      |255.255.248.0|129.14.16.0 - 129.14.23.255|129.14.23.255|2046                |
-|VLAN 55: Servicio técnico|255.255.255.0|129.14.24.0 - 129.14.24.255|129.14.24.255|254                 |
-|VLAN 99: Nativa          |255.255.255.0|129.14.25.0 - 129.14.25.255|129.14.25.255|254                 |
-
-
+|Red                       |Subnet         |Rango Bloque                   |  Broadcast   |Usuarios disponibles|
+|--------------------------|---------------|-------------------------------|--------------|--------------------|
+|VLAN 20: Guests           |255.255.248.0  |172.19.0.0 - 172.19.7.255      |172.19.7.255  |2046                |
+|VLAN 50: Internal         |255.255.252.0  |172.19.8.0 - 172.19.11.255     |172.19.11.255 |1022                |
+|VLAN 55: Server, Printer  |255.255.255.0  |172.19.12.0 - 172.19.12.255    |172.19.12.255 |254                 |
+|VLAN 60: VOIP             |255.255.255.0  |172.19.13.0 - 172.19.13.255    |172.19.13.255 |254                 |
+|VLAN 99: Nativa           |255.255.255.0  |172.19.14.0 - 172.19.14.255    |172.19.14.255 |254                 |
+|LAN Servers               |255.255.255.0  |209.174.54.0 - 209.174.54.255  |209.174.54.255|254                 |
+|ISP_Claro                 |255.255.255.252|161.130.4.0 - 161.130.4.4      |161.130.4.4   |2                   |
+|ISP_SOHO                  |255.255.255.252|192.171.0.0 - 192.171.0.4      |192.171.0.4   |2                   |
+|ISP_Movis                 |255.255.255.252|200.190.3.0 - 200.190.3.4      |200.190.3.4   |2                   |
+|Internet links            |255.255.255.0  |11.131.5.0 - 11.131.5.4        |11.131.5.4    |2                   |
