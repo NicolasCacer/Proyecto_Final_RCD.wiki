@@ -32,7 +32,7 @@ Para cumplir con el diseño estructurado se deben cumplir los siguientes items d
 > |Red              |Bloque de red  |
 > |-----------------|---------------|
 > |LAN Servers      |209.174.54.0/24|
-> |Intranet Hospital| 172.19.0.0/16 |
+> |Intranet Hospital|172.19.0.0/16  |
 > |ISP_Claro        |161.130.4.0/24 |
 > |ISP_SOHO         |192.171.0.0/16 |
 > |ISP_Movis        |200.190.3.0/24 |
