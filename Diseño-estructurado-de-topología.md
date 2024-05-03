@@ -56,12 +56,37 @@ Para la redes se propone utilizar la cantidad de usuarios que se muestran a cont
 |VLAN 20: Guests           |2046    |
 |VLAN 50: Internal         |1022    |
 |VLAN 55: Server, Printer  |254     |
-|VLAN 60: VOIP             |30      |
+|VLAN 60: VOIP             |254     |
 |VLAN 99: Nativa           |254     |
 |ISP_Claro                 |2       |
 |ISP_SOHO                  |2       |
 |ISP_Movis                 |2       |
 |Internet links            |2       |
 
+1. Convertir el número de hosts deseados de decimal a binario  
+$1024_{10}$ = $10000000000_{2}$ (11 bits)  
+$254_{10} = 11111110_{2}$ (8 bits)
+
+2. Reservar 0's en la mascara de subred  
+Subnet 1024 hosts: 11111111.11111111.11111000.00000000 (255.255.248.0)  
+ Subnet 254 hosts: 11111111.11111111.11111111.00000000 (255.255.255.0)
+
+3. Calcular Incremento  
+1024 hosts: 11111111.11111111.11111000.00000000 (8 en el tercer octeto)  
+ 254 hosts: 11111111.11111111.11111111.00000000 (1 en el tercer octeto)
+
+4. Capacidad de usuarios  
+Subnet para 1024 hosts: $2^{11} - 2 = 2046$  
+ Subnet para 254 hosts: $2^{8} - 2 = 254$
+
+5. Calcular rango de red  
+
+|Red                      |Subnet       |Rango Bloque               |  Broadcast  |Usuarios disponibles|
+|-------------------------|-------------|---------------------------|-------------|--------------------|
+|VLAN 20: Estudiantes     |255.255.248.0|129.14.0.0 - 129.14.7.255  |129.14.7.255 |2046                |
+|VLAN 35: Biblioteca      |255.255.248.0|129.14.8.0 - 129.14.15.255 |129.14.15.255|2046                |
+|VLAN 40: Profesores      |255.255.248.0|129.14.16.0 - 129.14.23.255|129.14.23.255|2046                |
+|VLAN 55: Servicio técnico|255.255.255.0|129.14.24.0 - 129.14.24.255|129.14.24.255|254                 |
+|VLAN 99: Nativa          |255.255.255.0|129.14.25.0 - 129.14.25.255|129.14.25.255|254                 |
 
 
