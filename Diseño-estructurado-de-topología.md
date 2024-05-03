@@ -51,12 +51,12 @@ Para cumplir con el diseño estructurado se deben cumplir los siguientes items d
 Para la redes se propone utilizar la cantidad de usuarios que se muestran a continuación:
 |Red                       |Usuarios|
 |--------------------------|--------|
-|LAN Servers               |254     |
 |VLAN 20: Guests           |2046    |
 |VLAN 50: Internal         |1022    |
 |VLAN 55: Server, Printer  |254     |
 |VLAN 60: VOIP             |254     |
 |VLAN 99: Nativa           |254     |
+|LAN Servers               |254     |
 |ISP_Claro                 |2       |
 |ISP_SOHO                  |2       |
 |ISP_Movis                 |2       |
