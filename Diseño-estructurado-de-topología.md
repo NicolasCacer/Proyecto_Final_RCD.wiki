@@ -47,6 +47,21 @@ Para cumplir con el diseño estructurado se deben cumplir los siguientes items d
 > |VOIP           |60|
 > |Nativa         |99|
 
+## Subneteo
+
+Para la redes se propone utilizar la cantidad de usuarios que se muestran a continuación:
+|Red                       |Usuarios|
+|--------------------------|--------|
+|LAN Servers               |254     |
+|VLAN 20: Guests           |2046    |
+|VLAN 50: Internal         |1022    |
+|VLAN 55: Server, Printer  |254     |
+|VLAN 60: VOIP             |30      |
+|VLAN 99: Nativa           |254     |
+|ISP_Claro                 |2       |
+|ISP_SOHO                  |2       |
+|ISP_Movis                 |2       |
+|Internet links            |2       |
 
 
 
