@@ -88,6 +88,10 @@ write memory
 ## Multilayer Switch
 
 ## Routers
+Inicialmente se debe agregar el módulo NM-4A/S en cada uno de los Routers para permitir múltiples conexiones con cable serial. Esto se hace mediante la configuración física del router asi como se muestra a continuación:  
+> *Nota: *se debe apagar el router cuando se vaya a agregar el módulo
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/41ac767e-6770-455c-801a-bd6ee1399135)
+
 
 ## Home gateway
 
