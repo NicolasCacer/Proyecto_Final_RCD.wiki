@@ -124,8 +124,9 @@ Subnet para 1022 hosts: $2^{10} - 2 = 1022$
 |MLS         | 172.19.14.5   |255.255.255.0  |172.19.14.1     |
 |DHCP_Server | 172.19.14.6   |255.255.255.0  |172.19.14.1     |
 |LAP1        | 172.19.14.7   |255.255.255.0  |172.19.14.1     |
-|R_Hospital  | 172.19.14.1   |255.255.255.0  |NA              |
-|WLC         | 172.19.14.8   |255.255.255.0  |172.19.14.1     |
+|WLC1        | 172.19.14.8   |255.255.255.0  |172.19.14.1     |
+
+> *Nota:* el Wireless Lan Controller 1 tomará la IP finalizada en `.2` en cada VLAN, Por lo tanto cada pool de dirrecciones iniciaría en `.3`.
 
 ## LAN servidores
 
@@ -134,7 +135,6 @@ Subnet para 1022 hosts: $2^{10} - 2 = 1022$
 |Sever_web    |209.174.54.2   |255.255.255.0  |209.174.54.1    |
 |Sever_DNS    |209.174.54.3   |255.255.255.0  |209.174.54.1    |
 |Sever_Tracker|209.174.54.4   |255.255.255.0  |209.174.54.1    |
-|ISP_Net      |209.174.54.1   |255.255.255.0  |NA              |
 
 ## LAN SOHO
 
@@ -147,20 +147,23 @@ Subnet para 1022 hosts: $2^{10} - 2 = 1022$
 |Windows      | DHCP          | DHCP          | DHCP           |
 |Light        | DHCP          | DHCP          | DHCP           |
 |Door         | DHCP          | DHCP          | DHCP           |
-|Home_Gateway |192.171.0.1    |255.255.255.0  |NA              |
 
-## Intenet Links y routers
+## Intenet Links
+
+|Dispositivo  |Interfaz       | Dirección IP  |Subnet Mask    |
+|-------------|---------------|---------------|---------------|
+|ISP_Net      |Serial 0/0/0   |11.131.5.1     |255.255.255.0  |
+|ISP_Net      |Serial 0/1/0   |11.131.5.2     |255.255.255.0  |
+|ISP_Movis    |Serial 0/0/0   |11.131.5.3     |255.255.255.0  |
+|ISP_Movis    |Serial 0/1/0   |11.131.5.4     |255.255.255.0  |
+|ISP_Claro    |Serial 0/0/0   |11.131.5.5     |255.255.255.0  |
+|ISP_Claro    |Serial 0/1/0   |11.131.5.6     |255.255.255.0  |
+|ISP_Claro    |Serial 0/2/0   |161.130.4.1    |255.255.255.252|
+
+## Routers e ISP
 
 |Dispositivo  |Interfaz       | Dirección IP  |Subnet Mask    |
 |-------------|---------------|---------------|---------------|
 |ISP_Net      |Fa 0/1         |209.174.54.1   |255.255.255.0  |
-|ISP_Net      |Serial 0/0/0   |11.131.5.1     |255.255.255.0  |
-|ISP_Net      |Serial 0/1/0   |11.131.5.2     |255.255.255.0  |
-|ISP_Movis    |Fa 0/1         |200.190.3.1    |255.255.255.252|
-|ISP_Movis    |Serial 0/0/0   |11.131.5.3     |255.255.255.0  |
-|ISP_Movis    |Serial 0/1/0   |11.131.5.4     |255.255.255.0  |
 |Home_Gateway |Fa 0/0         |200.190.3.2    |255.255.255.252|
-|ISP_Claro    |Serial 0/0/0   |11.131.5.5     |255.255.255.0  |
-|ISP_Claro    |Serial 0/1/0   |11.131.5.6     |255.255.255.0  |
-|ISP_Claro    |Serial 0/2/0   |161.130.4.1    |255.255.255.252|
 |R_Hospital   |Serial 0/0/0   |161.130.4.2    |255.255.255.252|
