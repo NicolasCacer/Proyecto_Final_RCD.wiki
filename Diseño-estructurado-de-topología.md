@@ -158,19 +158,19 @@ Subnet para 2 hosts: $2^{2} - 2 = 2$
 
 ## Intenet Links
 
-|Dispositivo  |Interfaz       | Dirección IP  |Subnet Mask    |
-|-------------|---------------|---------------|---------------|
-|ISP_Net      |Serial 0/0/0   |11.131.5.1     |255.255.255.0  |
-|ISP_Net      |Serial 0/1/0   |11.131.5.2     |255.255.255.0  |
-|ISP_Movis    |Serial 0/0/0   |11.131.5.3     |255.255.255.0  |
-|ISP_Movis    |Serial 0/1/0   |11.131.5.4     |255.255.255.0  |
-|ISP_Claro    |Serial 0/0/0   |11.131.5.5     |255.255.255.0  |
-|ISP_Claro    |Serial 0/1/0   |11.131.5.6     |255.255.255.0  |
-|ISP_Claro    |Serial 0/2/0   |161.130.4.1    |255.255.255.252|
+|Dispositivo  |Interfaz     | Dirección IP  |Subnet Mask    |
+|-------------|-------------|---------------|---------------|
+|ISP_Net      |Serial 1/0   |11.131.5.1     |255.255.255.0  |
+|ISP_Net      |Serial 1/1   |11.131.5.2     |255.255.255.0  |
+|ISP_Movis    |Serial 1/0   |11.131.5.3     |255.255.255.0  |
+|ISP_Movis    |Serial 1/1   |11.131.5.4     |255.255.255.0  |
+|ISP_Claro    |Serial 1/0   |11.131.5.5     |255.255.255.0  |
+|ISP_Claro    |Serial 1/1   |11.131.5.6     |255.255.255.0  |
+|ISP_Claro    |Serial 1/2   |161.130.4.1    |255.255.255.252|
 
 ## Default Gateway a ISP
 
-|Dispositivo  |Interfaz       | Dirección IP  |Subnet Mask    |
-|-------------|---------------|---------------|---------------|
-|Home_Gateway |Fa 0/0         |200.190.3.2    |255.255.255.252|
-|R_Hospital   |Serial 0/0/0   |161.130.4.2    |255.255.255.252|
+|Dispositivo  |Interfaz     | Dirección IP  |Subnet Mask    |
+|-------------|-------------|---------------|---------------|
+|Home_Gateway |Fa 0/0       |200.190.3.2    |255.255.255.252|
+|R_Hospital   |Serial 1/0   |161.130.4.2    |255.255.255.252|
