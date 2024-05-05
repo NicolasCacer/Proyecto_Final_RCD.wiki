@@ -105,10 +105,11 @@ Subnet para 1022 hosts: $2^{10} - 2 = 1022$
 
 ## Intranet Hospital
 
-|Dispositivo | Dirección IP |Subnet Mask    |Default Gateway |
-|------------|--------------|---------------|----------------|
-|PC1         | DHCP         |255.255.248.0  |172.19.0.1      |
-
+|Dispositivo | Dirección IP  |Subnet Mask    |Default Gateway |
+|------------|---------------|---------------|----------------|
+|PC1         | DHCP          |255.255.248.0  |172.19.0.1      |
+|PC2         | DHCP          |255.255.248.0  |172.19.0.1      |
+|IP Phone    |172.19.13.2    |255.255.248.0  |172.19.13.1     |
 ## LAN servidores
 
 ## LAN SOHO
