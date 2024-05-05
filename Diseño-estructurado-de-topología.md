@@ -86,8 +86,8 @@ Subnet 1024 usuarios: 11111111.11111111.11111100.00000000 (255.255.252.0)
 4. Capacidad de usuarios  
 Subnet para 2046 hosts: $2^{11} - 2 = 2046$  
 Subnet para 1022 hosts: $2^{10} - 2 = 1022$  
- Subnet para 254 hosts: $2^{8} - 2 = 254$  
-   Subnet para 2 hosts: $2^{2} - 2 = 2$
+Subnet para 254 hosts: $2^{8} - 2 = 254$  
+Subnet para 2 hosts: $2^{2} - 2 = 2$
 
 5. Calcular rango de red  
 
