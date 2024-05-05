@@ -35,7 +35,7 @@ name Guests
 vlan 50
 name Internal
 vlan 55
-name Server, Printer
+name Server_Printer
 vlan 60
 name VOIPIP
 vlan 99
