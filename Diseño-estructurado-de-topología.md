@@ -160,10 +160,9 @@ Subnet para 1022 hosts: $2^{10} - 2 = 1022$
 |ISP_Claro    |Serial 0/1/0   |11.131.5.6     |255.255.255.0  |
 |ISP_Claro    |Serial 0/2/0   |161.130.4.1    |255.255.255.252|
 
-## Routers e ISP
+## Default Gateway a ISP
 
 |Dispositivo  |Interfaz       | Dirección IP  |Subnet Mask    |
 |-------------|---------------|---------------|---------------|
-|ISP_Net      |Fa 0/1         |209.174.54.1   |255.255.255.0  |
 |Home_Gateway |Fa 0/0         |200.190.3.2    |255.255.255.252|
 |R_Hospital   |Serial 0/0/0   |161.130.4.2    |255.255.255.252|
