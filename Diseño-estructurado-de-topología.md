@@ -127,6 +127,13 @@ Subnet para 1022 hosts: $2^{10} - 2 = 1022$
 |WLC1        | 172.19.14.8   |255.255.255.0  |172.19.14.1     |
 
 > *Nota:* el Wireless Lan Controller 1 tomará la IP finalizada en `.2` en cada VLAN, Por lo tanto cada pool de dirrecciones iniciaría en `.3`.
+> |VLAN|Direccción IP|Subnet Mask  |
+> |20  |172.19.0.2   |255.255.248.0|
+> |50  |172.19.8.2   |255.255.252.0|
+> |55  |172.19.12.2  |255.255.255.0|
+> |60  |172.19.13.2  |255.255.255.0|
+> |99  |172.19.14.2  |255.255.255.0|
+
 
 ## LAN servidores
 
