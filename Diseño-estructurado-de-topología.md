@@ -100,3 +100,17 @@ Subnet para 1022 hosts: $2^{10} - 2 = 1022$
 |ISP_SOHO                  |255.255.255.252|192.171.0.0 - 192.171.0.3      |192.171.0.3   |2                   |
 |ISP_Movis                 |255.255.255.252|200.190.3.0 - 200.190.3.3      |200.190.3.3   |2                   |
 |Internet links            |255.255.255.0  |11.131.5.0 - 11.131.5.3        |11.131.5.3    |2                   |
+
+# __Tablas de direccionamiento__
+
+## Intranet Hospital
+
+|Dispositivo | Dirección IP |Subnet Mask    |Default Gateway |
+|------------|--------------|---------------|----------------|
+|PC1         | DHCP         |255.255.248.0  |172.19.0.1      |
+
+## LAN servidores
+
+## LAN SOHO
+
+## Intenet Links
