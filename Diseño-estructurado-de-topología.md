@@ -14,8 +14,8 @@ Para cumplir con el diseño estructurado se deben cumplir los siguientes items d
 > |Puertos                 |Asignación              |Nodos Finales                                     |
 > |------------------------|------------------------|--------------------------------------------------|
 > |Fa 0/2-6, Gig 0/1-2     |VLAN 99: Nativa         |N/A                                               |
-> |Fa 0/7-10; Wireless NIC |VLAN 20: Guest          |PC_1, PC_2, Wireless Patient2, Smartphone_Patient1|
-> |Fa 0/11-25; Wireless NIC|VLAN 50: Internal       |PC_2,PC_4,Wireless Host_Doctor                    |
+> |Fa 0/7-10; Wireless NIC |VLAN 20: Guest          |PC_1, PC_3, Wireless Patient2, Smartphone_Patient1|
+> |Fa 0/11-25; Wireless NIC|VLAN 50: Internal       |PC_2, PC_4, Wireless Host_Doctor                  |
 > |Fa 0/16-20              |VLAN 55: Server, Printer|DHCP_Server, Printer0                             |
 > |Fa 0/21-24              |VLAN 60: VOIPIP         |Iphone0                                           |
 
