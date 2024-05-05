@@ -107,16 +107,23 @@ Subnet para 1022 hosts: $2^{10} - 2 = 1022$
 
 |Dispositivo | Dirección IP  |Subnet Mask    |Default Gateway |
 |------------|---------------|---------------|----------------|
-|PC1         | DHCP          | DHCP          |172.19.0.1      |
-|PC2         | DHCP          |255.255.252.0  |172.19.8.1      |
-|PC3         | DHCP          |255.255.248.0  |172.19.0.1      |
-|PC4         | DHCP          |255.255.252.0  |172.19.8.1      |
-|IP Phone    | DHCP          |255.255.255.0  |172.19.13.1     |
+|PC1         | DHCP          | DHCP          | DHCP           |
+|PC2         | DHCP          | DHCP          | DHCP           |
+|PC3         | DHCP          | DHCP          | DHCP           |
+|PC4         | DHCP          | DHCP          | DHCP           |
+|IP Phone    | DHCP          | DHCP          | DHCP           |
+|W_Patient2  | DHCP          | DHCP          | DHCP           |
+|SPhone_Patient1| DHCP       | DHCP          | DHCP           |
+|W_Doctor    | DHCP          | DHCP          | DHCP           |
 |Printer0    | 172.19.12.4   |255.255.248.0  |172.19.13.1     |
-|Wireless Patient2| DHCP          |255.255.248.0  |172.19.0.1      |
-|Smartphone_Patient1| DHCP          |255.255.248.0  |172.19.0.1      |
-|Wireless Host_Doctor| DHCP          |255.255.2.0  |172.19.8.1      |
-|SW1         | 172.19.14.     |255.255.255.0  |172.19.0.1      |
+|SW1         | 172.19.14.3   |255.255.255.0  |172.19.14.1     |
+|SW2         | 172.19.14.4   |255.255.255.0  |172.19.14.1     |
+|MLS         | 172.19.14.5   |255.255.255.0  |172.19.14.1     |
+|DHCP_Server | 172.19.14.6   |255.255.255.0  |172.19.14.1     |
+|LAP1        | 172.19.14.7   |255.255.255.0  |172.19.14.1     |
+|R_Hospital  | 172.19.14.1   |255.255.255.0  |NA              |
+|WLC         | 172.19.14.8   |255.255.255.0  |172.19.14.1     |
+
 
 
 ## LAN servidores
