@@ -46,7 +46,7 @@ Para cumplir con el diseño estructurado se deben cumplir los siguientes items d
 > |VOIP           |60|
 > |Nativa         |99|
 
-## Subneteo
+# __Subneteo de redes__
 
 Para la redes se propone utilizar la cantidad de usuarios que se muestran a continuación:
 > *Nota:* Se consideraron estos tamaños de subredes por la posible escalabilidad a futuro de cada red según se daría en un contexto real.  
