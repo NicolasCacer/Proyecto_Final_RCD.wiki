@@ -156,7 +156,7 @@ Subnet para 2 hosts: $2^{2} - 2 = 2$
 |Light        | DHCP          | DHCP          | DHCP           |
 |Door         | DHCP          | DHCP          | DHCP           |
 
-## Intenet Links
+## Internet Links
 
 |Dispositivo  |Interfaz     | Dirección IP  |Subnet Mask    |
 |-------------|-------------|---------------|---------------|
@@ -173,4 +173,5 @@ Subnet para 2 hosts: $2^{2} - 2 = 2$
 |Dispositivo  |Interfaz     | Dirección IP  |Subnet Mask    |
 |-------------|-------------|---------------|---------------|
 |Home_Gateway |Fa 0/0       |200.190.3.2    |255.255.255.252|
+|ISP_Movis    |Fa 0/0       |200.190.3.1    |255.255.255.252|
 |R_Hospital   |Serial 1/0   |161.130.4.2    |255.255.255.252|
