@@ -68,8 +68,8 @@ Para la redes se propone utilizar la cantidad de usuarios que se muestran a cont
 1. Convertir el número de hosts deseados de decimal a binario  
 $2046_{10}$ = $11111111110_{2}$ (11 bits)  
 $1022_{10}$ = $1111111110_{2}$ (10 bits)  
-$254_{10} = 11111110_{2}$ (8 bits)
-$2_{10}$ = $10_{2}$ (2 bits)  
+$254_{10} = 11111110_{2}$ (8 bits)  
+$2_{10}$ = $10_{2}$ (2 bits)
 
 2. Reservar 0's en la mascara de subred  
 Subnet 2046 usuarios: 11111111.11111111.11111000.00000000 (255.255.248.0)  
