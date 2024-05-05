@@ -69,22 +69,22 @@ $254_{10} = 11111110_{2}$ (8 bits)
 $2_{10}$ = $10_{2}$ (2 bits)  
 
 2. Reservar 0's en la mascara de subred  
-Subnet 2046 usuarios: 11111111.11111111.11111000.00000000 (255.255.248.0)
+Subnet 2046 usuarios: 11111111.11111111.11111000.00000000 (255.255.248.0)  
 Subnet 1024 usuarios: 11111111.11111111.11111100.00000000 (255.255.252.0)  
- Subnet 254 usuarios: 11111111.11111111.11111111.00000000 (255.255.255.0)
+ Subnet 254 usuarios: 11111111.11111111.11111111.00000000 (255.255.255.0)  
    Subnet 2 usuarios: 11111111.11111111.11111111.11111100 (255.255.255.252)
 
 3. Calcular Incremento  
-2046 usuarios: 11111111.11111111.11111000.00000000 (8 en el tercer octeto)
+2046 usuarios: 11111111.11111111.11111000.00000000 (8 en el tercer octeto)  
 1022 usuarios: 11111111.11111111.11111100.00000000 (4 en el tercer octeto)  
- 254 usuarios: 11111111.11111111.11111111.00000000 (1 en el tercer octeto)
+ 254 usuarios: 11111111.11111111.11111111.00000000 (1 en el tercer octeto)  
    2 usuarios: 11111111.11111111.11111111.11111100 (4 en el cuarto octeto)
 
 4. Capacidad de usuarios  
 Subnet para 2046 hosts: $2^{11} - 2 = 2046$  
 Subnet para 1022 hosts: $2^{10} - 2 = 1022$  
- Subnet para 254 hosts: $ 2^{8} - 2 = 254$
-   Subnet para 2 hosts: $ 2^{2} - 2 = 2$
+ Subnet para 254 hosts: $2^{8} - 2 = 254$  
+   Subnet para 2 hosts: $2^{2} - 2 = 2$
 
 5. Calcular rango de red  
 
@@ -96,10 +96,10 @@ Subnet para 1022 hosts: $2^{10} - 2 = 1022$
 |VLAN 60: VOIP             |255.255.255.0  |172.19.13.0 - 172.19.13.255    |172.19.13.255 |254                 |
 |VLAN 99: Nativa           |255.255.255.0  |172.19.14.0 - 172.19.14.255    |172.19.14.255 |254                 |
 |LAN Servers               |255.255.255.0  |209.174.54.0 - 209.174.54.255  |209.174.54.255|254                 |
+|LAN SOHO                  |255.255.255.0  |192.171.0.0 - 192.171.0.255    |192.171.0.255 |254                 |
 |ISP_Claro                 |255.255.255.252|161.130.4.0 - 161.130.4.3      |161.130.4.3   |2                   |
-|ISP_SOHO                  |255.255.255.252|192.171.0.0 - 192.171.0.3      |192.171.0.3   |2                   |
 |ISP_Movis                 |255.255.255.252|200.190.3.0 - 200.190.3.3      |200.190.3.3   |2                   |
-|Internet links            |255.255.255.0  |11.131.5.0 - 11.131.5.3        |11.131.5.3    |2                   |
+|Internet Links            |255.255.255.0  |11.131.5.0 - 11.131.5.3        |11.131.5.3    |2                   |
 
 # __Tablas de direccionamiento__
 
@@ -134,5 +134,16 @@ Subnet para 1022 hosts: $2^{10} - 2 = 1022$
 |ISP_NET      |209.174.54.1   |255.255.255.0  |NA              |
 
 ## LAN SOHO
+|Dispositivo  | Dirección IP  |Subnet Mask    |Default Gateway |
+|-------------|---------------|---------------|----------------|
+|Printer_OF   |192.171.0.2    |255.255.255.0  |192.171.0.1     |
+|PC_OF        | DHCP          | DHCP          | DHCP           |
+|Laptop_OF    | DHCP          | DHCP          | DHCP           |
+|SPhone_OF    | DHCP          | DHCP          | DHCP           |
+|Windows      | DHCP          | DHCP          | DHCP           |
+|Light        | DHCP          | DHCP          | DHCP           |
+|Door         | DHCP          | DHCP          | DHCP           |
+|Home_Gateway |192.171.0.1    |255.255.255.0  |NA              |
 
 ## Intenet Links
+
