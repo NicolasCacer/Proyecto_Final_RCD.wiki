@@ -178,7 +178,65 @@ Inicialmente se debe agregar el módulo NM-4A/S en cada uno de los Routers para 
 
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/41ac767e-6770-455c-801a-bd6ee1399135)
 ```
-
+enable
+configure terminal
+hostname R1_Hospital
+enable secret cisco
+line console 0
+password cisco
+login
+logging synchronous
+exit
+banner motd # Bienvenido al Router del Hospital !!! #
+no ip domain-lookup
+username Admin password cisco
+ip domain-name r1hospital.com
+crypto key generate rsa
+1024
+line vty 0 15
+transport input all
+password cisco
+login local
+exit
+ip ssh version 2
+interface fastEthernet 0/0.20
+encapsulation dot1Q 20
+ip address 172.19.0.1 255.255.248.0
+ip helper-address 172.19.14.6
+exit
+interface fastEthernet 0/0.50
+encapsulation dot1Q 50
+ip address 172.19.8.1 255.255.252.0
+ip helper-address 172.19.14.6
+exit
+interface fastEthernet 0/0.55
+encapsulation dot1Q 55
+ip address 172.19.12.1 255.255.255.0
+ip helper-address 172.19.14.6
+exit
+interface fastEthernet 0/0.60
+encapsulation dot1Q 60
+ip address 172.19.13.1 255.255.255.0
+ip helper-address 172.19.14.6
+exit
+interface fastEthernet 0/0.99
+encapsulation dot1Q 99 native
+ip address 172.19.14.1 255.255.255.0
+ip helper-address 172.19.14.6
+exit
+interface fastEthernet 0/0
+no shutdown
+exit
+interface serial 1/0
+ip address 161.130.4.2 255.255.255.252
+no shutdown
+exit
+router eigrp 1
+network 161.130.4.0
+network 172.19.14.0
+end
+write memory
+!
 ```
 
 ## Cloud
