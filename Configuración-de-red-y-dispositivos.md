@@ -248,6 +248,7 @@ write memory
 ## Home gateway
 
 ## Wireless Lan Controller
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/38ecabf2-4c29-4a5c-8108-6c9461d23f22)
 
 ## Light Access Point
 
