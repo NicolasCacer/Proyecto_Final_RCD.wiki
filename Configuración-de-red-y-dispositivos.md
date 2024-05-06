@@ -86,7 +86,7 @@ write memory
 ```
 
 ## Multilayer Switch
-
+Lo primero que se debe hacer es agregar el módulo de AC Power Supply para ender el multilayer switch.
 ## Routers
 Inicialmente se debe agregar el módulo NM-4A/S en cada uno de los Routers para permitir múltiples conexiones con cable serial. Esto se hace mediante la configuración física del router asi como se muestra a continuación:  
 > _Nota:_ se debe apagar el router cuando se vaya a agregar el módulo  
