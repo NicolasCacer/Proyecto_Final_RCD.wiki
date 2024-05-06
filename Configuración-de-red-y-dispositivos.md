@@ -80,11 +80,13 @@ exit
 interface range fastEthernet 0/21-24
 switchport mode access
 switchport access vlan 60
+exit
+service password-encryption
 end
 write memory
 !
 ```
-* [SW2.txt](https://github.com/NicolasCacer/Proyecto_Final_RCD/files/15215422/SW2.txt)
+* [SW2.txt](https://github.com/NicolasCacer/Proyecto_Final_RCD/files/15215595/SW2.txt)
 
 
 ## Multilayer Switch
@@ -175,6 +177,9 @@ Inicialmente se debe agregar el módulo NM-4A/S en cada uno de los Routers para 
 > _Nota:_ se debe apagar el router cuando se vaya a agregar el módulo  
 
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/41ac767e-6770-455c-801a-bd6ee1399135)
+```
+
+```
 
 ## Cloud
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/7561b8b1-5a02-4e69-9db8-b676e3c3d67e)
