@@ -254,7 +254,11 @@ write memory
 ## Servers
 ### DHCP
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/e02db3a7-93e2-4c07-8f9c-9ab90ce3d087)
+### DNS
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/05ed95a0-fd76-4a7b-946b-340ea161e6f6)
+### Web
 
+### Tracker
 
 ## PCs, Laptops y Smathphones
 
