@@ -252,6 +252,9 @@ write memory
 ## Light Access Point
 
 ## Servers
+### DHCP
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/e02db3a7-93e2-4c07-8f9c-9ab90ce3d087)
+
 
 ## PCs, Laptops y Smathphones
 
