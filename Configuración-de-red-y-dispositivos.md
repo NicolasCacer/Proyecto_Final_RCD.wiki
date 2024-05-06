@@ -161,6 +161,8 @@ exit
 interface range gigabitEthernet 1/0/21-24
 switchport mode access
 switchport access vlan 60
+exit
+ip routing
 end
 write memory
 !
