@@ -243,8 +243,14 @@ network 161.130.4.0
 network 172.19.14.0
 end
 write memory
+exit
 !
 ```
+Para configurar todos los demás Routers se puede repetir el procedimiento con los siguientes comandos en cada archivo
+* [R_Claro.txt](https://github.com/NicolasCacer/Proyecto_Final_RCD/files/15238595/R_Claro.txt)
+* [R_Movis.txt](https://github.com/NicolasCacer/Proyecto_Final_RCD/files/15238597/R_Movis.txt)
+* [ISP_Net.txt](https://github.com/NicolasCacer/Proyecto_Final_RCD/files/15238603/ISP_Net.txt)
+
 
 ## Cloud
 Para el objeto de cloud solo es necesario indicar el medio que se va a utilizar, en ese caso cable de Ethernet  
