@@ -267,9 +267,9 @@ A este dispositivo solo es necesario agregar las direcciones IPv4 de manera est�
 ## Servers
 
 ### DHCP
-Al servidor DHCP del hospital se le debe configurar sus direcciones estáticas en la VLAN 55, y luego se deben crear los pools de direcciones para cada VLAN de la red. Se debe asegurar que el servicio DHCP esté encendido, y se recomienda apagar todos los ostros servicios del servidor.
+Al servidor DHCP del hospital se le debe configurar sus direcciones estáticas en la VLAN 55, y luego se deben crear los pools de direcciones para cada VLAN de la red. Se debe asegurar que el servicio DHCP esté encendido, y se recomienda apagar todos los ostros servicios del servidor. Vale la pena aclara que el DHCP solo se configuró para las VLANs que lo requieren, mientras que otras como la VLAN 99 o 55 no lo necesitan.
 
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/e02db3a7-93e2-4c07-8f9c-9ab90ce3d087)
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/6e7581a5-0ec1-4a86-8878-d61e2e4d2eca)
 
 ### DNS
 Para configurar el servidor DNS se debe encender el servicio DNS y agregar el vinculo entre el dominio `www.dan.net` y la dirección IP del servidor web. De igual manera se recomienda apagar los todos los demás servicios que ofrece el dispositivo.
