@@ -260,9 +260,14 @@ Para configurar el WLC1 se recomienda hacer la configuración inicial de manera 
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/38ecabf2-4c29-4a5c-8108-6c9461d23f22)
 
 ## Light Access Point
-A este dispositivo solo es necesario agregar las direcciones IPv4 de manera estática dentro de la VLAN Nativa. Cuando se configure el WLC, este dispositivo automáticamente reconocerá las WLANS configuradas y permitirá el acceso a los hosts inalámbricos
+A este dispositivo solo es necesario agregar las direcciones IPv4 de manera estática dentro de la VLAN Nativa. Cuando se configure el WLC, este dispositivo automáticamente reconocerá las WLANS configuradas y permitirá el acceso a los hosts inalámbricos.  
+
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/df60f5c9-2ea0-45a8-9c9e-51ae4b36b215)
+
 ## Servers
 ### DHCP
+Al servidor DHCP del hospital se le debe configurar sus direcciones estáticas en la VLAN 55, y luego se deben crear los pools de direcciones para cada VLAN de la red. Se debe asegurar que el servicio DHCP esté encendido, y se recomienda apagar todos los ostros servicios del servidor.
+
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/e02db3a7-93e2-4c07-8f9c-9ab90ce3d087)
 ### DNS
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/05ed95a0-fd76-4a7b-946b-340ea161e6f6)
