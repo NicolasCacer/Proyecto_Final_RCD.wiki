@@ -1,7 +1,7 @@
 A continuacion se muestra la configuración de todos los dispositivos que participan en la red
 
 ## Switches
-
+El siguiente código se puede copiar y pegar directamente en la interfaz CLI de cada switch en el modo user EXCEC `Switch>`.
 ```
 enable
 configure terminal
