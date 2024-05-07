@@ -309,3 +309,4 @@ En cuanto a Laptops, se debe agregar el módulo WPC300N para darle al dispositiv
 ## IP Phone y printers
 
 ## IoT
+Para configurar los dispositivos de IoT se deben tener en cuento dos aspectos, el primero es que se vincule a la red SOHO con el SSID correcto `SOHO` y la clave del WIFI que en este caso se configuró como `123Cisco`. Ya con estas configuraciones, solo falta indicarle a cada dispositivo IoT desde las configuraciones globales para que su servidor IoT sea el Home Gateway y se pueda manejar remotamente
