@@ -260,7 +260,7 @@ Para configurar el WLC1 se recomienda hacer la configuración inicial de manera 
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/38ecabf2-4c29-4a5c-8108-6c9461d23f22)
 
 ## Light Access Point
-
+A este dispositivo solo es necesario agregar las direcciones IPv4 de manera estática dentro de la VLAN Nativa. Cuando se configure el WLC, este dispositivo automáticamente reconocerá las WLANS configuradas y permitirá el acceso a los hosts inalámbricos
 ## Servers
 ### DHCP
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/e02db3a7-93e2-4c07-8f9c-9ab90ce3d087)
