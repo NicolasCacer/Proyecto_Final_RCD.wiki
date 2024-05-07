@@ -205,27 +205,27 @@ ip ssh version 2
 interface fastEthernet 0/0.20
 encapsulation dot1Q 20
 ip address 172.19.0.1 255.255.248.0
-ip helper-address 172.19.14.6
+ip helper-address 172.19.12.3
 exit
 interface fastEthernet 0/0.50
 encapsulation dot1Q 50
 ip address 172.19.8.1 255.255.252.0
-ip helper-address 172.19.14.6
+ip helper-address 172.19.12.3
 exit
 interface fastEthernet 0/0.55
 encapsulation dot1Q 55
 ip address 172.19.12.1 255.255.255.0
-ip helper-address 172.19.14.6
+ip helper-address 172.19.12.3
 exit
 interface fastEthernet 0/0.60
 encapsulation dot1Q 60
 ip address 172.19.13.1 255.255.255.0
-ip helper-address 172.19.14.6
+ip helper-address 172.19.12.3
 exit
 interface fastEthernet 0/0.99
 encapsulation dot1Q 99 native
 ip address 172.19.14.1 255.255.255.0
-ip helper-address 172.19.14.6
+ip helper-address 172.19.12.3
 exit
 interface fastEthernet 0/0
 no shutdown
@@ -265,22 +265,35 @@ A este dispositivo solo es necesario agregar las direcciones IPv4 de manera est�
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/df60f5c9-2ea0-45a8-9c9e-51ae4b36b215)
 
 ## Servers
+
 ### DHCP
 Al servidor DHCP del hospital se le debe configurar sus direcciones estáticas en la VLAN 55, y luego se deben crear los pools de direcciones para cada VLAN de la red. Se debe asegurar que el servicio DHCP esté encendido, y se recomienda apagar todos los ostros servicios del servidor.
 
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/e02db3a7-93e2-4c07-8f9c-9ab90ce3d087)
+
 ### DNS
+Para configurar el servidor DNS se debe encender el servicio DNS y agregar el vinculo entre el dominio `www.dan.net` y la dirección IP del servidor web. De igual manera se recomienda apagar los todos los demás servicios que ofrece el dispositivo.
+
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/05ed95a0-fd76-4a7b-946b-340ea161e6f6)
+
 ### Web
+Para configurar el servidor web se debe encender el servicio HTTP y HTTPS, alli se van a encontrar los archivos que contendrán la página web personalizada. Para cargar los archivos se puede importar el código que se relizó para mostrar la página web. De igual manera se recomienda apagar los todos los demás servicios que ofrece el dispositivo.  
+
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/00046ebf-78c2-410e-ab8c-814d13a205e8)
+
 
 ### Tracker
-
-## PCs, Laptops y Smathphones
-
-## IP Phone y printers
-
-## IoT
 
 ```
 código va acá
 ```
+
+## PCs, Laptops y Smathphones
+
+Los PCs solo deben tener configurado el modo DHCP, y eso se hace simplemente seleccionando el checkbox que indica si usar direccionamiento DHCP o estático. Es posible que cada vez que se cierre el archivo de packet tracer se tenga que volver a selecionar este modo en los PCs conectados a Ethernet.
+
+En cuanto a Laptops, se debe agregar el módulo WPC300N para darle al dispositivo una NIC card con WIFI. El Laptop debe apagarse desde la configuración física mientras se intercambia el módulo, para que luego desde `Desktop > PC Wireless` se pueda realizar la conexión por WIFI al introducir la clave `123Cisco` en cualquiera de las redes disponibles en el lugar.
+
+## IP Phone y printers
+
+## IoT
