@@ -266,7 +266,9 @@ Una vez que ya se selecciona el medio, solo falta agregar la conexión entre los
 ## Home gateway
 
 ## Wireless Lan Controller
-Para configurar el WLC1 se recomienda hacer la configuración inicial de manera aislada, en donde solo se conecte el WLC a un PC auxiliar. Ambos ya deben tener una dirección IP estática que les permita comunicarse entre sí. Una vez que se establezca la conexión, se busca en el web browser del PC la dirección ip del WLC1. Allí aparecerá la siguiente página web, en donde se utilizó usuario `Admin` y clave `123Cisco`.
+
+Para configurar el WLC1 se recomienda hacer la configuración inicial de manera aislada, en donde solo se conecte el WLC a un PC auxiliar. Ambos ya deben tener una dirección IP estática que les permita comunicarse entre sí. Una vez que se establezca la conexión, se busca en el web browser del PC la dirección ip del WLC1. Allí aparecerá la siguiente página web, en donde se utilizó usuario `Admin` y clave `123Cisco`.  
+
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/38ecabf2-4c29-4a5c-8108-6c9461d23f22)
 
 ## Light Access Point
