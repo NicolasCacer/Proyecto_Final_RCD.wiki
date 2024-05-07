@@ -1,7 +1,7 @@
 A continuacion se muestra la configuración de todos los dispositivos que participan en la red
 
 ## Switches
-El siguiente código se puede copiar y pegar directamente en la interfaz CLI de cada switch en el modo user EXCEC `Switch>`.
+El siguiente código se puede copiar y pegar directamente en la interfaz CLI del switch 1 en el modo user EXCEC `Switch>`.
 ```
 enable
 configure terminal
@@ -86,6 +86,7 @@ end
 write memory
 !
 ```
+Para configurar el Switch 2 se puede realizar el mismo procedimiento con el siguiente archivo de texto
 * [SW2.txt](https://github.com/NicolasCacer/Proyecto_Final_RCD/files/15215595/SW2.txt)
 
 
@@ -177,6 +178,8 @@ Inicialmente se debe agregar el módulo NM-4A/S en cada uno de los Routers para 
 > _Nota:_ se debe apagar el router cuando se vaya a agregar el módulo  
 
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/41ac767e-6770-455c-801a-bd6ee1399135)
+
+Una vez que ya se tengan las conexiones seriales se puede copiar y pegar los siguientes comandos desde el modo user EXCEC `Router>`.
 ```
 enable
 configure terminal
@@ -240,7 +243,12 @@ write memory
 ```
 
 ## Cloud
+Para el objeto de cloud solo es necesario indicar el medio que se va a utilizar, en ese caso cable de Ethernet  
+
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/7561b8b1-5a02-4e69-9db8-b676e3c3d67e)
+
+Una vez que ya se selecciona el medio, solo falta agregar la conexión entre los dos puertos en uso como es el Coaxial7 y Ethernet6  
+
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/ca0787be-9f51-4eeb-be7d-36e0268929fe)
 
 
@@ -248,6 +256,7 @@ write memory
 ## Home gateway
 
 ## Wireless Lan Controller
+Para configurar el WLC1 se recomienda hacer la configuración inicial de manera aislada, en donde solo se conecte el WLC a un PC auxiliar. Ambos ya deben tener una dirección IP estática que les permita comunicarse entre sí. Una vez que se establezca la conexión, se busca en el web browser del PC la dirección ip del WLC1. Allí aparecerá la siguiente página web, en donde se utilizó usuario `Admin` y clave `123Cisco`.
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/38ecabf2-4c29-4a5c-8108-6c9461d23f22)
 
 ## Light Access Point
