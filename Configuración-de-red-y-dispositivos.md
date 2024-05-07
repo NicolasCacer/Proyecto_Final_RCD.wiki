@@ -234,6 +234,10 @@ interface serial 1/0
 ip address 161.130.4.2 255.255.255.252
 no shutdown
 exit
+interface serial 1/1
+ip address 161.130.4.2 255.255.255.252
+no shutdown
+exit
 router eigrp 1
 network 161.130.4.0
 network 172.19.14.0
