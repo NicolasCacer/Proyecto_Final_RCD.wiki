@@ -264,7 +264,8 @@ Una vez que ya se selecciona el medio, solo falta agregar la conexión entre los
 
 
 ## Home gateway
-A este dispositivo se le debe configura la interfaz que se contecta a la red WAN y la red LAN. También desde este dispositivo se pueden controlar los dispositivo IoT cuando se accede en el web broswer desde cualquier disposistivo de la misma LAN
+A este dispositivo se le debe configura la interfaz que se contecta a la red WAN y la red LAN. También desde este dispositivo se pueden controlar los dispositivo IoT cuando se accede en el web broswer desde cualquier disposistivo de la misma LAN [1]
+
 ## Wireless Lan Controller
 
 Para configurar el WLC1 se recomienda hacer la configuración inicial de manera aislada, en donde solo se conecte el WLC a un PC auxiliar. Ambos ya deben tener una dirección IP estática que les permita comunicarse entre sí. Una vez que se establezca la conexión, se busca en el web browser del PC la dirección ip del WLC1. Allí aparecerá la siguiente página web, en donde se utilizó usuario `Admin` y clave `123Cisco`.  
