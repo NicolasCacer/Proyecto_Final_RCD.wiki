@@ -264,7 +264,7 @@ Una vez que ya se selecciona el medio, solo falta agregar la conexión entre los
 
 
 ## Home gateway
-
+A este dispositivo se le debe configura la interfaz que se contecta a la red WAN y la red LAN. También desde este dispositivo se pueden controlar los dispositivo IoT cuando se accede en el web broswer desde cualquier disposistivo de la misma LAN
 ## Wireless Lan Controller
 
 Para configurar el WLC1 se recomienda hacer la configuración inicial de manera aislada, en donde solo se conecte el WLC a un PC auxiliar. Ambos ya deben tener una dirección IP estática que les permita comunicarse entre sí. Una vez que se establezca la conexión, se busca en el web browser del PC la dirección ip del WLC1. Allí aparecerá la siguiente página web, en donde se utilizó usuario `Admin` y clave `123Cisco`.  
@@ -309,4 +309,4 @@ En cuanto a Laptops, se debe agregar el módulo WPC300N para darle al dispositiv
 ## IP Phone y printers
 
 ## IoT
-Para configurar los dispositivos de IoT se deben tener en cuento dos aspectos, el primero es que se vincule a la red SOHO con el SSID correcto `SOHO` y la clave del WIFI que en este caso se configuró como `123Cisco`. Ya con estas configuraciones, solo falta indicarle a cada dispositivo IoT desde las configuraciones globales para que su servidor IoT sea el Home Gateway y se pueda manejar remotamente
+Para configurar los dispositivos de IoT [1] se deben tener en cuento dos aspectos, el primero es que se vincule a la red SOHO con el SSID correcto `SOHO` y la clave del WIFI que en este caso se configuró como `123Cisco`. Ya con estas configuraciones, solo falta indicarle a cada dispositivo IoT desde las configuraciones globales para que su servidor IoT sea el Home Gateway y se pueda manejar remotamente
