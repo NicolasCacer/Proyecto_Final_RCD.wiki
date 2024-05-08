@@ -17,6 +17,6 @@ Se debe realizar la verificación del cumplimiento de cada requisito, y además 
 En el siguiente [link](https://www.youtube.com/) se encontrá el video que resume el desarrollo del proyecto final
 
 ## Referencias
-> [1] 5.1.1.2 Packet Tracer - Adding IoT devices to Smart_Homes [[5.1.1.2 Packet Tracer - Adding IoT devices to Smart_Homes](https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/5.1.1.2%20Packet%20Tracer%20-%20Adding%20IoT%20devices%20to%20Smart_Homes.pdf)](https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/5.1.1.2%20Packet%20Tracer%20-%20Adding%20IoT%20devices%20to%20Smart_Homes.pdf)  
+> [1] 5.1.1.2 Packet Tracer - Adding IoT devices to Smart_Homes [https://contenthub.netacad.com](https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/5.1.1.2%20Packet%20Tracer%20-%20Adding%20IoT%20devices%20to%20Smart_Homes.pdf)  
 [2] ref 2  
 [3] ref 3
