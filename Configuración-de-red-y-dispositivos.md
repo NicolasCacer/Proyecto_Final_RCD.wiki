@@ -79,7 +79,7 @@ switchport access vlan 55
 exit
 interface range fastEthernet 0/21-24
 switchport mode access
-switchport access vlan 60
+switchport voice vlan 60
 exit
 service password-encryption
 end
