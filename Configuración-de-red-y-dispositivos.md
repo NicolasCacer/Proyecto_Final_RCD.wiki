@@ -87,7 +87,8 @@ write memory
 !
 ```
 Para configurar el Switch 2 se puede realizar el mismo procedimiento con el siguiente archivo de texto
-* [SW2.txt](https://github.com/NicolasCacer/Proyecto_Final_RCD/files/15215595/SW2.txt)
+* [SW2.txt](https://github.com/NicolasCacer/Proyecto_Final_RCD/files/15263552/SW2.txt)
+
 
 
 ## Multilayer Switch
