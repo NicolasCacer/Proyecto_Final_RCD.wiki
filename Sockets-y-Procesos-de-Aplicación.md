@@ -2,19 +2,19 @@
 
 Como funciona el proceso completo y que condiciones cumple
 
-# W_Doctor
+## W_Doctor
 
 ```
 #script
 ```
 
-# SPhone_OF
+## SPhone_OF
 
 ```
 #script
 ```
 
-# Server Tracker
+## Server Tracker
 
 ```
 #script
