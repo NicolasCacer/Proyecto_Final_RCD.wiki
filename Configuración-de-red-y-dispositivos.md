@@ -146,6 +146,7 @@ no shutdown
 exit
 interface vlan 99
 ip address 172.19.14.5 255.255.255.0
+no shutdown
 exit
 ip default-gateway 172.19.14.1
 interface range gigabitEthernet 1/0/1-6
