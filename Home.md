@@ -18,5 +18,5 @@ En el siguiente [link](https://www.youtube.com/) se encontrá el video que resum
 
 ## Referencias
 > [1] Cisco Networking Academy. (2014). Packet Tracer - Adding IoT devices to Smart Homes. [PDF]. NetAcad Content Hub. [https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/5.1.1.2%20Packet%20Tracer%20-%20Adding%20IoT%20devices%20to%20Smart_Homes.pdf](https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/5.1.1.2%20Packet%20Tracer%20-%20Adding%20IoT%20devices%20to%20Smart_Homes.pdf)  
-[2] ref 2  
+[2] Packet Tracer 8.1.1 tutorial - IP telephony basic configuration (2023). [Online] available: [https://www.packettracernetwork.com/tutorials/voipconfiguration.html](https://www.packettracernetwork.com/tutorials/voipconfiguration.html) 
 [3] ref 3
