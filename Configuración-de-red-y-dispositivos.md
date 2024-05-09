@@ -232,6 +232,9 @@ max-ephones 8
 ip source-address 172.19.13.1 port 2000
 auto assign 1 to 8
 exit
+ephone-dn 1
+number 54001
+exit
 interface fastEthernet 0/0.99
 encapsulation dot1Q 99 native
 ip address 172.19.14.1 255.255.255.0
