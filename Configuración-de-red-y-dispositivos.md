@@ -307,9 +307,7 @@ Para configurar el servidor web se debe encender el servicio HTTP y HTTPS, alli 
 
 ### Tracker
 
-```
-código va acá
-```
+Para este servidor se requiere configurar manualmente las direcciones de red que se muestran en el diseño estructurado de redes. Este servidor va a permitir la interacción entre el smarthphone de la red SOHO y el W_Doctor en la intraNet del Hospital. Para más detalles sobre el funcionamiento a nivel de capa de aplicación se puede revisar la página de [Sockets y Proceso de Aplicación](https://www.youtube.com)
 
 ## PCs, Laptops y Smathphones
 
