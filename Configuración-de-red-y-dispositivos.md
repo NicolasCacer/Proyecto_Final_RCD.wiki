@@ -232,9 +232,6 @@ max-ephones 8
 ip source-address 172.19.13.1 port 2000
 auto assign 1 to 8
 exit
-ephone-dn 1
-number 54001
-exit
 interface fastEthernet 0/0.99
 encapsulation dot1Q 99 native
 ip address 172.19.14.1 255.255.255.0
@@ -321,6 +318,15 @@ Los PCs solo deben tener configurado el modo DHCP, y eso se hace simplemente sel
 En cuanto a Laptops, se debe agregar el módulo WPC300N para darle al dispositivo una NIC card con WIFI. El Laptop debe apagarse desde la configuración física mientras se intercambia el módulo, para que luego desde `Desktop > PC Wireless` se pueda realizar la conexión por WIFI al introducir la clave `123Cisco` en cualquiera de las redes disponibles en el lugar.
 
 ## IP Phone y printers
+
+'''
+configure terminal
+ephone-dn 1
+number 12345
+end
+exit
+!
+'''
 
 ## IoT
 Para configurar los dispositivos de IoT [1] se deben tener en cuento dos aspectos, el primero es que se vincule a la red SOHO con el SSID correcto `SOHO` y la clave del WIFI que en este caso se configuró como `123Cisco`. Ya con estas configuraciones, solo falta indicarle a cada dispositivo IoT desde las configuraciones globales para que su servidor IoT sea el Home Gateway y se pueda manejar remotamente
