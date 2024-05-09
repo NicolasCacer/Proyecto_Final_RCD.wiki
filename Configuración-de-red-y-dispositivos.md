@@ -220,7 +220,17 @@ exit
 interface fastEthernet 0/0.60
 encapsulation dot1Q 60
 ip address 172.19.13.1 255.255.255.0
-ip helper-address 172.19.12.3
+exit
+ip dhcp pool VOICE
+network 172.19.13.0 255.255.255.0
+default-router 172.19.13.1
+option 150 ip 172.19.13.1
+exit
+telephony-service
+max-dn 8
+max-ephones 8
+ip source-address 172.19.13.1 port 2000
+auto assign 1 to 8
 exit
 interface fastEthernet 0/0.99
 encapsulation dot1Q 99 native
