@@ -307,7 +307,7 @@ Para configurar el servidor web se debe encender el servicio HTTP y HTTPS, alli 
 
 ### Tracker
 
-Para este servidor se requiere configurar manualmente las direcciones de red que se muestran en el diseño estructurado de redes. Este servidor va a permitir la interacción entre el smarthphone de la red SOHO y el W_Doctor en la intraNet del Hospital. Para más detalles sobre el funcionamiento a nivel de capa de aplicación se puede revisar la página de [Sockets y Proceso de Aplicación](https://www.youtube.com)
+Para este servidor se requiere configurar manualmente las direcciones de red que se muestran en el diseño estructurado de redes. Este servidor va a permitir la interacción entre el smarthphone de la red SOHO y el W_Doctor en la intraNet del Hospital. Para más detalles sobre el funcionamiento a nivel de capa de aplicación se puede revisar la página de [Sockets y Proceso de Aplicación](https://github.com/NicolasCacer/Proyecto_Final_RCD/wiki/Sockets-y-Procesos-de-Aplicaci%C3%B3n#procesos-de-aplicaci%C3%B3n)
 
 ## PCs, Laptops y Smathphones
 
@@ -318,16 +318,19 @@ En cuanto a Laptops, se debe agregar el módulo WPC300N para darle al dispositiv
 ## IP Phone y printers
 ### IP Phone
 Para configurar el telefono IP se debe conectar el telefono a su adpatador de poder en la interfaz física del dispositivo. Luego de un tiempo se le asignará una dirección ip, y cuando ya tenga esta, desde el Router se debe realizar la asignación del número telefónico. Para ellos de debe acceder a la terminal CLI del router R_Hospital con la clave `cisco` hasta llegar al modo de configuración privilegiado `R_Hospital# ` en donde se puede copiar el siguiente código.
-'''
+```
 configure terminal
 ephone-dn 1
 number 12345
 end
 exit
 !
-'''
+```
 De esta manera se agregó el número telefónico en directorio 1 con el número de línea 12345
+
 ### Printer
+
 Para configurar la impresa basta con simplemente asignar la dirección estática en las configuraciones de fastethernet0 que provee el dispoistivo al seleccionarlo en Packet Tracer.
+
 ## IoT
 Para configurar los dispositivos de IoT [1] se deben tener en cuento dos aspectos, el primero es que se vincule a la red SOHO con el SSID correcto `SOHO` y la clave del WIFI que en este caso se configuró como `123Cisco`. Ya con estas configuraciones, solo falta indicarle a cada dispositivo IoT desde las configuraciones globales para que su servidor IoT sea el Home Gateway y se pueda manejar remotamente
