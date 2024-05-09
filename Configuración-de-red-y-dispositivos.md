@@ -318,7 +318,7 @@ Los PCs solo deben tener configurado el modo DHCP, y eso se hace simplemente sel
 En cuanto a Laptops, se debe agregar el módulo WPC300N para darle al dispositivo una NIC card con WIFI. El Laptop debe apagarse desde la configuración física mientras se intercambia el módulo, para que luego desde `Desktop > PC Wireless` se pueda realizar la conexión por WIFI al introducir la clave `123Cisco` en cualquiera de las redes disponibles en el lugar.
 
 ## IP Phone y printers
-
+Para configurar el telefono IP se debe conectar el telefono a su adpatador de poder en la interfaz física del dispositivo. Luego de un tiempo se le asignará una dirección ip, y cuando ya tenga esta, desde el Router se debe realizar la asignación del número telefónico. Para ellos de debe acceder a la terminal CLI del router R_Hospital con la clave `cisco` hasta llegar al modo de configuración privilegiado `R_Hospital# ` en donde se puede copiar el siguiente código.
 '''
 configure terminal
 ephone-dn 1
@@ -327,6 +327,7 @@ end
 exit
 !
 '''
+De esta manera se agregó el número telefónico en directorio 1 con el número de línea 12345
 
 ## IoT
 Para configurar los dispositivos de IoT [1] se deben tener en cuento dos aspectos, el primero es que se vincule a la red SOHO con el SSID correcto `SOHO` y la clave del WIFI que en este caso se configuró como `123Cisco`. Ya con estas configuraciones, solo falta indicarle a cada dispositivo IoT desde las configuraciones globales para que su servidor IoT sea el Home Gateway y se pueda manejar remotamente
