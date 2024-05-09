@@ -92,7 +92,7 @@ Para configurar el Switch 2 se puede realizar el mismo procedimiento con el sigu
 
 
 ## Multilayer Switch
-Lo primero que se debe hacer es agregar el módulo de AC Power Supply para ender el multilayer switch. Una vez hecho lo anterior, desde la terminal CLI se puede copiar y pegar los siguientes comandos desde el modo user EXCEC `Switch>`.
+Lo primero que se debe hacer es agregar el módulo de AC Power Supply para encender el multilayer switch. Una vez hecho lo anterior, desde la terminal CLI se puede copiar y pegar los siguientes comandos desde el modo user EXCEC `Switch>`.
 ```
 enable
 configure terminal
