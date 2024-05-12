@@ -6,13 +6,16 @@ aca se deben verificar el cumplimiento de los requisitos de red
 ### Conexiones remotas
 
 ## SOHO
-### Red local
-### IoT remote access
-### Conexiones remotas
+### Red Local
 
 ## Servidores
+### Red Local
 
-## internet
-# Conectividar Internet
+## Internet
+### Red Local
+
 # Funcionalidad servicios
-# Sockets
+## HTTP y HTTPS
+## Spanning Tree
+## IoT remote access
+## TCP Sockets
