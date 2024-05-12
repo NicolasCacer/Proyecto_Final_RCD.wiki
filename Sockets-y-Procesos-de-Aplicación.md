@@ -119,3 +119,5 @@ def main():
 if __name__ == "__main__":
 	main()
 ```
+## Desktop App Wireless Doctor
+explicar la app, colocar los archivos y el código
