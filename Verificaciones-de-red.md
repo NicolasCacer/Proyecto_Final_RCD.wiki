@@ -1,4 +1,5 @@
 aca se deben verificar el cumplimiento de los requisitos de red
+
 # Conectividad de redes
 ## Hopsital
 ### Misma VLAN
