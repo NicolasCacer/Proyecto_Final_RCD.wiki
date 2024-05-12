@@ -2,46 +2,7 @@
 
 La solución de software orientada al seguimiento remoto de un paciente ubicado en la red SOHO, utilizará una aplicación en el smarthphone llamada `Tracker App` para monitorizar su temperatura. Las mediciones de temperatura son generadas aleatoriamente dentro de un rango de 30°C y 45°C. Las mediciones capturadas por la Tracker App son enviadas al servidor Tracker Server, ubicado en la LAN de servidores, cada segundo. El servidor Tracker Server cuenta con una aplicación `Tracker Replay` que recibe las mediciones enviadas por la Tracker App y las reenvía a la aplicación `Tracker Dashboard`. Esta última se ejecuta en un computador portátil inalámbrico (denominado “Wireless Host_Doctor”) ubicado en la Intranet HOSPITAL. La aplicación “Tracker Dashboard” permite a la Doctora visualizar las mediciones capturadas por el dispositivo inteligente instalado en el paciente y las alertas generadas al superar los 40°C. Las aplicaciones intercambian mensajes a través de sockets.
 
-## W_Doctor
-
-```
-from tcp import *
-from time import *
-
-serverIP = "209.174.54.4"
-serverPort = 1234
-
-client = TCPClient()
-
-def onTCPConnectionChange(type):
-	print("\nconnection to " + client.remoteIP() + " was " + str('established')if type == 0 else str('Connection closed by '+client.remoteIP()+'. Please run again the program') if type == 3 else None)
-
-def onTCPReceive(data):
-	temp = []
-	for i in data.split(','):
-		temp.append(float(i))
-	print(("received data: " + str(temp[-1])) if len(temp)>1 else str('Waiting for Data'))
-	if temp[-1] >= 40:
-		print('\n################################################')
-		print('     ALERTA DE ALTA TEMPERATURA: '+ str(temp[-1]))
-		print('################################################\n')
-
-def main():
-	client.onConnectionChange(onTCPConnectionChange)
-	client.onReceive(onTCPReceive)
-	client.connect(serverIP, serverPort)
-
-	while True:
-		data = "dash request"
-		client.send(data)
-
-		sleep(2)
-
-if __name__ == "__main__":
-	main()
-```
-
-## SPhone_OF
+## SmarthPhone SOHO (Tracker App)
 
 ```
 from tcp import *
@@ -76,7 +37,7 @@ if __name__ == "__main__":
 	main()
 ```
 
-## Server Tracker
+## Servidor Tracker (Tracker Replay)
 
 ```
 from tcp import *
@@ -115,6 +76,45 @@ def main():
 	# don't let it finish
 	while True:
 		sleep(3600)
+
+if __name__ == "__main__":
+	main()
+```
+
+## Wireless Doctor (Tracker Dashboard)
+
+```
+from tcp import *
+from time import *
+
+serverIP = "209.174.54.4"
+serverPort = 1234
+
+client = TCPClient()
+
+def onTCPConnectionChange(type):
+	print("\nconnection to " + client.remoteIP() + " was " + str('established')if type == 0 else str('Connection closed by '+client.remoteIP()+'. Please run again the program') if type == 3 else None)
+
+def onTCPReceive(data):
+	temp = []
+	for i in data.split(','):
+		temp.append(float(i))
+	print(("received data: " + str(temp[-1])) if len(temp)>1 else str('Waiting for Data'))
+	if temp[-1] >= 40:
+		print('\n################################################')
+		print('     ALERTA DE ALTA TEMPERATURA: '+ str(temp[-1]))
+		print('################################################\n')
+
+def main():
+	client.onConnectionChange(onTCPConnectionChange)
+	client.onReceive(onTCPReceive)
+	client.connect(serverIP, serverPort)
+
+	while True:
+		data = "dash request"
+		client.send(data)
+
+		sleep(2)
 
 if __name__ == "__main__":
 	main()
