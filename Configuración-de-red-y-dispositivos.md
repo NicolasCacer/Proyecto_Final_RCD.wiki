@@ -301,6 +301,8 @@ Para configurar el servidor DNS se debe encender el servicio DNS y agregar el vi
 
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/05ed95a0-fd76-4a7b-946b-340ea161e6f6)
 
+Adicionalmente se configuró un nombre de dominio para acceder vía web browser a el servidor que controla los dispositivos de IoT. Sin embargo, esto fue solo funcional para dispositivos que estuvieran dentro de la LAN SOHO. Si se busca `www.iot.com` debería dar acceso con la la clave y contraseña `admin` para controlar todos los IoT.
+
 ### Web
 Para configurar el servidor web se debe encender el servicio HTTP y HTTPS, alli se van a encontrar los archivos que contendrán la página web personalizada. Para cargar los archivos se puede importar el código que se relizó para mostrar la página web. De igual manera se recomienda apagar los todos los demás servicios que ofrece el dispositivo.  
 
