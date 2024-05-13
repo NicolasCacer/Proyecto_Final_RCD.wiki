@@ -84,6 +84,20 @@ if __name__ == "__main__":
 ## Wireless Doctor (Tracker Dashboard)
 
 ```
+from gui import *
+from cli import *
+from json import *
+from time import *
+
+count = 0
+
+def guiEvent(type, args):
+	print('guiEvent: ' + type + ',' + dumps(args))
+
+def cliEvent(type, args):
+	print('cliEvent: ' + type + ',' + dumps(args))
+	CLI.exit()
+	
 from tcp import *
 from time import *
 
@@ -104,17 +118,22 @@ def onTCPReceive(data):
 		print('\n################################################')
 		print('     ALERTA DE ALTA TEMPERATURA: '+ str(temp[-1]))
 		print('################################################\n')
+	GUI.update('Current Temperature: ', temp)
+
 
 def main():
+	GUI.setup()
+	CLI.setup
+	
 	client.onConnectionChange(onTCPConnectionChange)
 	client.onReceive(onTCPReceive)
 	client.connect(serverIP, serverPort)
 
 	while True:
-		data = "dash request"
+		data = "fetch"
 		client.send(data)
 
-		sleep(2)
+		sleep(1)
 
 if __name__ == "__main__":
 	main()
