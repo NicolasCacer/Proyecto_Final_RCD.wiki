@@ -138,6 +138,215 @@ def main():
 if __name__ == "__main__":
 	main()
 ```
+```
+<application>
+  
+  <!-- Unique ID to identify this project,
+       recommend using reverse domain name notation -->
+  <id>net.netacad.cisco.example_desktop</id>
+  <version>1.0</version>
+  <name>Desktop Example</name>
+  
+  <!-- Optional tags -->
+  <description>Desktop example with desktop GUI app and CLI commands</description>
+  <author>Packet Tracer Team</author>
+  <contact/>
+  
+  <!-- If this app is to be installed on the Desktop,
+       provide this tag and its children. -->
+  <gui>
+    <name>Tracker Dashboard</name>
+    <html>main.html</html>
+    <icon>icon.png</icon>
+    <background>true</background>
+  </gui>
+  
+  <!-- If this app is to provide commands in the Command Prompt,
+       provide this tag and a command tag for each command. -->
+  <cli>
+    <command>
+      <name>example_cmd</name>
+      <description>Example Command</description>
+    </command>
+    <command>
+      <name>example_cmd2</name>
+      <description>Example Command 2</description>
+    </command>
+  </cli>
+  
+  <!-- If this app is to be exported, you can specify the devices
+       that this app will automatically installed on.
+	   Either the gui or cli tag is required.
+	   Possible values are PC, Laptop, Server, Tablet, Smartphone, SBC, Thing. -->
+  <auto-install>
+    <device>PC</device>
+    <device>Laptop</device>
+    <device>Server</device>
+    <device>Tablet</device>
+    <device>Smartphone</device>
+    <device>SBC</device>
+    <device>Thing</device>
+  </auto-install>
+  
+</application>
+```
+```
+.main-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+    font-family: sans-serif;
+}
+
+h1 {
+    margin: 18px 0px;
+    font-size: 48px;
+    font-weight: 800;
+}
+
+h2 {
+    margin: 2px 0px;
+    font-size: 18px;
+    font-weight: 300;
+}
+
+.info {
+    display: flex;
+    text-align: left;
+    color: black;
+    flex-direction: column;
+    width: 60%;
+}
+
+.tracker {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 16px 0px;
+}
+
+#label {
+    margin-left: 4px;
+}
+
+img {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 64px;
+    height: auto;
+}
+
+span{
+	margin: 2px 0px;
+	font-size: 12px;
+}
+
+#temperatureTable {
+    border-collapse: collapse;
+    width: 300px; /* Reduced width */
+    max-height: 200px; /* Reduced height */
+    overflow-y: auto; /* Enable vertical scroll */
+    margin: 8px 0px;
+}
+
+#temperatureTable th,
+#temperatureTable td {
+    text-align: center;
+    color: black;
+    padding: 8px;
+}
+
+#temperatureTable tbody tr:nth-child(odd) {
+    background-color: lightblue;
+}
+
+#temperatureTable tbody tr:nth-child(even) {
+    background-color: white;
+}
+```
+```
+function update(type, args) {
+    var label = document.getElementById('label');
+    var alertSpan = document.getElementById('alert');
+    label.innerText = type + ' ' + args[args.length - 1]; // Update label with the most recent temperature reading
+    
+    // Update table with last 20 temperature values
+    var table = document.getElementById('temperatureTable');
+    var tbody = table.getElementsByTagName('tbody')[0];
+    tbody.innerHTML = ''; // Clear existing table body content
+    
+    // Insert new rows in reverse order
+    for (var i = Math.max(0, args.length - 1); i >= Math.max(0, args.length - 20); i--) {
+        var row = tbody.insertRow();
+        var cellIndex = row.insertCell(0); // Add new cell for index column
+        var cellValue = row.insertCell(1); // Add new cell for value column
+        
+        // Populate index and value cells
+        cellIndex.innerText = args.length - i; // Reverse index from 20 to 1
+        cellValue.innerText = args[i];
+    }
+    
+    // Check if the value is over 39.9
+    if (parseFloat(args[args.length - 1]) > 39.9) {
+        label.style.color = 'red';
+        alertSpan.style.color = 'red';
+        alertSpan.innerText = 'Alert: Temperature is way too high! Contact immediately';
+    } 
+    // Check if the value is under 35
+    else if (parseFloat(args[args.length - 1]) < 35) {
+        label.style.color = 'darkblue';
+        alertSpan.style.color = 'darkblue';
+        alertSpan.innerText = 'Alert: Temperature is very low! Contact immediately';
+    }
+    else {
+        label.style.color = 'black';
+        alertSpan.innerText = '';
+    }
+}
+```
+```
+<html>
+<head>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+</head>
+
+<body onload='onLoad()'>
+    <div class="main-container">
+        <h1>Patient Tracker</h1>
+        <div class="info">
+            <h2>Patient ID: 1021836251</h2>
+            <h2>Name: John Doe</h2>
+            <h2>Age: 76</h2>
+        </div>
+        <div class="tracker">
+            <span id='label'></span>
+            <span id='alert'></span>
+            <table id="temperatureTable" border="1">
+                <thead>
+                    <tr>
+                        <th>Number Register</th>
+                        <th>Temperature in °C</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Table rows will be dynamically populated by JavaScript -->
+                </tbody>
+            </table>
+        </div>
+        <img src='icon.png' class='right-align' alt="IMG">
+    </div>
+</body>
+</html>
+```
+![icon](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/571a116e-8d92-4dae-8147-21500b3d47c4)
+
+
 ## Desktop App Wireless Doctor
 explicar la app, colocar los archivos y el código
 
