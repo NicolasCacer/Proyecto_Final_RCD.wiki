@@ -349,7 +349,7 @@ function update(type, args) {
 </html>
 ```
 ### Archivo [gui]icon.png
-* ![icon](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/571a116e-8d92-4dae-8147-21500b3d47c4)
+> ![icon](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/571a116e-8d92-4dae-8147-21500b3d47c4)
 
 
 ## Desktop App Wireless Doctor
