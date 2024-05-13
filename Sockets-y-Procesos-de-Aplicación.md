@@ -351,8 +351,15 @@ function update(type, args) {
 ### Archivo [gui]icon.png
 > ![icon](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/571a116e-8d92-4dae-8147-21500b3d47c4)
 
-
+Para finalizar con las instalación de este programa se da click en el boton de install to Desktop para que aparezca la aplicación en el Desktop.
 ## Desktop App Wireless Doctor
-explicar la app, colocar los archivos y el código
+Desde el desktop del Laptop del doctor se busca la aplicación que se acabo de crear y se ingresa al seleccionar el icono de la aplicación  
+
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/af408937-a1f4-43ae-951e-8dadffdf697b)
+
+Una vez que se ingresa a la aplicación se muestra la siguiente información, en donde se podrán ver los últimos 20 registros y se dará una alerta si la temperatura está muy baja o muy alta.
+
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/6753131b-0f45-4534-881c-1181b5c2caa6)
+
 
 ## Página web
