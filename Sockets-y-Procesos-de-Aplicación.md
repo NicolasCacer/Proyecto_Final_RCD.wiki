@@ -3,7 +3,6 @@
 La solución de software orientada al seguimiento remoto de un paciente ubicado en la red SOHO, utilizará una aplicación en el smarthphone llamada `Tracker App` para monitorizar su temperatura. Las mediciones de temperatura son generadas aleatoriamente dentro de un rango de 30°C y 45°C. Las mediciones capturadas por la Tracker App son enviadas al servidor Tracker Server, ubicado en la LAN de servidores, cada segundo. El servidor Tracker Server cuenta con una aplicación `Tracker Replay` que recibe las mediciones enviadas por la Tracker App y las reenvía a la aplicación `Tracker Dashboard`. Esta última se ejecuta en un computador portátil inalámbrico (denominado “Wireless Host_Doctor”) ubicado en la Intranet HOSPITAL. La aplicación “Tracker Dashboard” permite a la Doctora visualizar las mediciones capturadas por el dispositivo inteligente instalado en el paciente y las alertas generadas al superar los 40°C. Las aplicaciones intercambian mensajes a través de sockets.
 
 ## SmarthPhone SOHO (Tracker App)
-
 ```
 from tcp import *
 from time import *
@@ -38,7 +37,6 @@ if __name__ == "__main__":
 ```
 
 ## Servidor Tracker (Tracker Replay)
-
 ```
 from tcp import *
 from time import *
@@ -82,7 +80,7 @@ if __name__ == "__main__":
 ```
 
 ## Wireless Doctor (Tracker Dashboard)
-
+### Código para archivo Main.py
 ```
 from gui import *
 from cli import *
@@ -138,6 +136,7 @@ def main():
 if __name__ == "__main__":
 	main()
 ```
+### Código para archivo app_manifest.xml
 ```
 <application>
   
@@ -190,6 +189,7 @@ if __name__ == "__main__":
   
 </application>
 ```
+### Código para archivo [gui]style.css
 ```
 .main-container {
     display: flex;
@@ -269,6 +269,7 @@ span{
     background-color: white;
 }
 ```
+### Código para archivo [gui]script.js
 ```
 function update(type, args) {
     var label = document.getElementById('label');
@@ -309,6 +310,7 @@ function update(type, args) {
     }
 }
 ```
+### Código para archivo [gui]main.html
 ```
 <html>
 <head>
@@ -344,7 +346,8 @@ function update(type, args) {
 </body>
 </html>
 ```
-![icon](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/571a116e-8d92-4dae-8147-21500b3d47c4)
+### Archivo [gui]icon.png
+* ![icon](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/571a116e-8d92-4dae-8147-21500b3d47c4)
 
 
 ## Desktop App Wireless Doctor
