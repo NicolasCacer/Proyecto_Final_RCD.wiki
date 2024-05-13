@@ -80,6 +80,8 @@ if __name__ == "__main__":
 ```
 
 ## Wireless Doctor (Tracker Dashboard)
+Para poder utilizar la aplicación Trcaker Dashboard en necesario crear una plantilla para una App de Desktop en python desde la función de programming en el W_Doctor. Se generarán archivos por default, en donde se puede copiar y pegar cada uno de los códigos presentados para reemplazar estos archivos de default.
+
 ### Código para archivo Main.py
 ```
 from gui import *
