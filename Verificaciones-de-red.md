@@ -2,13 +2,22 @@ aca se deben verificar el cumplimiento de los requisitos de red
 
 # Conectividad de redes
 **Aquí encontrarás todas las verificaciones necesarias para comprobar el funcionamiento de la red**
-## Hopsital
-Para la red Hospital se usaron los protocolos ICMP y MQTT en el simulador de Cisco Packet Tracer, el primero para comprobar conexiones entre vlan por cable y el segundo para comprobar las conexiones wireless (en ocasiones conexiones IoT).
+
+A lo largo de las simulaciones se usaron los protocolos ICMP y MQTT en el simulador de Cisco Packet Tracer, el primero para comprobar conexiones entre vlan por cable y el segundo para comprobar las conexiones wireless (en ocasiones conexiones IoT).
+> ![Imagen3](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/8454a423-a5ff-432d-9186-3485f6ee2ce9)
+
 ### Misma VLAN
 Probar conexión entre PC1 y PC3 (misma VLAN)
+> ![Imagen4](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/c3136302-cfbe-481e-a6d8-7b63e02f37e1)
+> ![Imagen6](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/0ba7556d-c899-404c-aec7-a0244f4bf7c1)
 
 ### Diferentes VLAN
+Probar conexión entre PC1 y PC4 (diferente VLAN)
+> ![Imagen7](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/9ed27328-775d-41be-8062-55177875ba1c)
+
 ### Conexiones remotas
+Proabar conexión entre los dispositivos PC1 -- W_Doctor y W_Doctor -- Server_Tracer (conexiones remotas)
+> ![Imagen8](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/f5ea7510-75d1-4df2-8ad7-08c36cd16218)
 
 ## SOHO
 ### Red Local
