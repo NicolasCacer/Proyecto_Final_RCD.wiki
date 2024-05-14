@@ -6,6 +6,8 @@ aca se deben verificar el cumplimiento de los requisitos de red
 A lo largo de las simulaciones se usaron los protocolos ICMP y MQTT en el simulador de Cisco Packet Tracer, el primero para comprobar conexiones entre vlan por cable y el segundo para comprobar las conexiones wireless (en ocasiones conexiones IoT).
 > ![Imagen3](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/8454a423-a5ff-432d-9186-3485f6ee2ce9)
 
+## Hospital
+
 ### Misma VLAN
 Probar conexión entre PC1 y PC3 (misma VLAN)
 > ![Imagen4](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/c3136302-cfbe-481e-a6d8-7b63e02f37e1)
@@ -24,6 +26,10 @@ Proabar conexión entre los dispositivos PC1 -- W_Doctor y W_Doctor -- Server_Tr
 
 ## Servidores
 ### Red Local
+![Imagen1](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/17cfedfc-1af7-4ee8-858e-5d346fd9df5a)
+
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/ce0cd3dd-6fe2-4d28-b1f5-0148a1d0ad6b)
+
 
 ## Internet
 ### Red Local
