@@ -333,7 +333,7 @@ De esta manera se agregó el número telefónico en directorio 1 con el número 
 
 ## Printer
 
-Para configurar la impresa basta con simplemente asignar la dirección estática en las configuraciones de fastethernet0 que provee el dispoistivo al seleccionarlo en Packet Tracer.
+Para configurar la impresora basta con simplemente asignar la dirección estática en las configuraciones de fastethernet0 que provee el dispoistivo al seleccionarlo en Packet Tracer.
 
 ## IoT
 Para configurar los dispositivos de IoT [[1]](https://github.com/NicolasCacer/Proyecto_Final_RCD/wiki#referencias) se deben tener en cuento dos aspectos, el primero es que se vincule a la red SOHO con el SSID correcto `SOHO` y la clave del WIFI que en este caso se configuró como `123Cisco`. Ya con estas configuraciones, solo falta indicarle a cada dispositivo IoT desde las configuraciones globales para que su servidor IoT sea el Home Gateway y se pueda manejar remotamente
