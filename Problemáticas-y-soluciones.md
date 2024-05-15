@@ -16,3 +16,7 @@ Esto permitió que el host extrajera datos exitosamente.
 
 Solución al problema de visualización web
 El segundo problema de visualización web fue sustituido por una web con propósitos visuales. En su reemplazo, se utilizó una app integrada en el dispositivo portátil del doctor. Esta app genera un script con interfaz gráfica que no solo es capaz de utilizar HTML para la visualización, sino también realizar consultas y fetch al tracker server para actualizar los datos presentados en tiempo real.
+
+### Notas
+
+Finalmente como comentario se debe mencionar algunas inconsistencias debido al propio funcionamiento de cisco packet tracer en donde encontraos que algunos *pings* realizados para dispositivos de la SOHO estaban siendo bloqueados por el flujo del homegateway.
