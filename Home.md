@@ -18,8 +18,11 @@ En el siguiente [link](https://www.youtube.com/) se encuentra el video que resum
 
 ## Historial de Actas
 Acta 1 - [Acta de Reunión 1.pdf](https://github.com/NicolasCacer/Proyecto_Final_RCD/files/15327726/Acta.de.Reunion.1.pdf)
+
 Acta 2 - [Acta de Reunión 2.pdf](https://github.com/NicolasCacer/Proyecto_Final_RCD/files/15327728/Acta.de.Reunion.2.pdf)
+
 Acta 3 - [Acta.de.Reunion.3.pdf](https://github.com/NicolasCacer/Proyecto_Final_RCD/files/15327729/Acta.de.Reunion.3.pdf)
+
 
 ## Referencias
 > [1] Cisco Networking Academy. (2014). Packet Tracer - Adding IoT devices to Smart Homes. [PDF]. NetAcad Content Hub. [https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/5.1.1.2%20Packet%20Tracer%20-%20Adding%20IoT%20devices%20to%20Smart_Homes.pdf](https://contenthub.netacad.com/legacy/I2PT/1.1/en/course/files/5.1.1.2%20Packet%20Tracer%20-%20Adding%20IoT%20devices%20to%20Smart_Homes.pdf)  
