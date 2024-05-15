@@ -1,7 +1,7 @@
 
 ## Problemáticas encontradas
 
-La principal problemática surgió en la comunicación de datos entre el smartphone de la SOHO y el host del hospital en búsqueda de acceso a los datos. Principalmente, la comunicación cliente-servidor entre el teléfono y el tracker server fue exitosa, sin contratiempos, recibiendo números aleatorios generados y realizando un eco de confirmación. En el momento de implementar el host del hospital como segundo host, buscando realizar un "fetch" de datos, se encontró un problema de colisión donde el servidor detectaba dos conexiones pero no generaba respuestas al host del hospital.
+La principal problemática surgió en la comunicación de datos entre el smartphone de la SOHO y el host del hospital en búsqueda de acceso a los datos. Principalmente, la comunicación cliente-servidor entre el teléfono y el tracker server fue exitosa, sin contratiempos, recibiendo números aleatorios generados y realizando un echo de confirmación. En el momento de implementar el host del hospital como segundo host, buscando realizar un "fetch" de datos, se encontró un problema de colisión donde el servidor detectaba dos conexiones pero no generaba respuestas al host del hospital.
 
 Después de solucionarlo, encontramos un segundo problema que fue el uso de esos datos de variables guardadas dentro del ambiente y servicios HTTP. Se buscaron muchas alternativas y soluciones junto a videos/tutoriales, pero lamentablemente no fueron exitosos.
 
