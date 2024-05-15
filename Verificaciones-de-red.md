@@ -16,10 +16,13 @@ Probar conexión entre PC1 y PC3 (misma VLAN)
 ### Diferentes VLAN
 Probar conexión entre PC1 y PC4 (diferente VLAN)
 > ![Imagen7](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/9ed27328-775d-41be-8062-55177875ba1c)
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/cd55203a-7b47-412c-a91a-7f66251119e7)
+
 
 ### Conexiones remotas
 Proabar conexión entre los dispositivos PC1 -- W_Doctor y W_Doctor -- Server_Tracer (conexiones remotas)
 > ![Imagen8](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/f5ea7510-75d1-4df2-8ad7-08c36cd16218)
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/c130663d-184e-4f78-a068-a878a9923e1e)
 
 ## SOHO
 ### Red Local
