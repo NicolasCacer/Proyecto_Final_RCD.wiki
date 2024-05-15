@@ -6,32 +6,41 @@ aca se deben verificar el cumplimiento de los requisitos de red
 A lo largo de las simulaciones se usaron los protocolos ICMP y MQTT en el simulador de Cisco Packet Tracer, el primero para comprobar conexiones entre vlan por cable y el segundo para comprobar las conexiones wireless (en ocasiones conexiones IoT).
 > ![Imagen3](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/8454a423-a5ff-432d-9186-3485f6ee2ce9)
 
-## Hospital
+## LAN Hospital
 
 ### Misma VLAN
-Probar conexión entre PC1 y PC3 (misma VLAN)
-> ![Imagen4](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/c3136302-cfbe-481e-a6d8-7b63e02f37e1)
+Para probar la conexión entre dispositivos de la misma VLAN usamos el ICMP entre el PC1 y el PC3 (misma VLAN)
 > ![Imagen6](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/0ba7556d-c899-404c-aec7-a0244f4bf7c1)
+> ![Imagen4](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/c3136302-cfbe-481e-a6d8-7b63e02f37e1)
 
 ### Diferentes VLAN
-Probar conexión entre PC1 y PC4 (diferente VLAN)
-> ![Imagen7](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/9ed27328-775d-41be-8062-55177875ba1c)
+Ahora se intenta lo mismo pero entre dispositivos de VLANs distintas (PC1 y PC4)
 > ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/cd55203a-7b47-412c-a91a-7f66251119e7)
+> ![Imagen7](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/9ed27328-775d-41be-8062-55177875ba1c)
 
 
 ### Conexiones remotas
-Proabar conexión entre los dispositivos PC1 -- W_Doctor y W_Doctor -- Server_Tracer (conexiones remotas)
-> ![Imagen8](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/f5ea7510-75d1-4df2-8ad7-08c36cd16218)
+Para comprobar la eficacia de este enlace, se probó la conexión entre los dispositivos PC1 -- W_Doctor y W_Doctor -- Server_Tracer (conexiones remotas)
 > ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/c130663d-184e-4f78-a068-a878a9923e1e)
+> ![Imagen8](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/f5ea7510-75d1-4df2-8ad7-08c36cd16218)
 
 ## SOHO
-### Red Local
+### Conexiones locales
+Aquí está la comprobación de conexión entre algunos dispositivos dentro de la red local
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/b0b11207-a00d-4cb0-b214-2dc13788bed6)
+
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/014d560b-9a70-4470-a804-9b561993ee77)
+
+### Conexiones remotas
+Ahora las conexiones tanto wireless como lejanas (con otras LAN)
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/a8ab8beb-1516-4eaf-95cf-714bf29ab3ad)
+
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/0f360739-49f9-4eae-bb98-f349276e4a41)
+
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/bc8faed7-38bd-4765-9ede-5ce9b58f34ad)
+
 
 ## Servidores
-### Red Local
-![Imagen1](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/17cfedfc-1af7-4ee8-858e-5d346fd9df5a)
-
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/ce0cd3dd-6fe2-4d28-b1f5-0148a1d0ad6b)
 
 
 ## Internet
