@@ -70,4 +70,5 @@ Para esta red, se simula, con el protocolo ICMP, la conexión entre los routers 
 
 ## TCP Sockets
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/dd1e15bf-a808-45e3-800c-92b3a675a432)
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/13f291a5-8a6b-43e1-aa0a-c087c165b5a6)
 
