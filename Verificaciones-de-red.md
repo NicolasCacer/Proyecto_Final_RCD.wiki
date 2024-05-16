@@ -98,11 +98,6 @@ Se puede observar que el mensaje TCP para HTTPS fue exitoso.
 
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/3e944946-fd4f-4d7e-b7e9-68586cf3f8b7)
 
-## Spanning Tree
-Acá se puede observar el estado del Witch 2, el cual es el que se encuentra bloqueado por el protocolo.  
-
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/9a0315ee-8d7f-49f5-88c0-4f50adc33c72)
-
 ## IoT remote access
 Acá se puede ver el control de acceso que tienen los dispositivos de la LAN SOHO cuando buscan en el web browser www.iot.com y se registran con usuario admin y clave admin.  
 
