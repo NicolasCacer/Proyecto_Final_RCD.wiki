@@ -59,3 +59,5 @@ Ahora las conexiones tanto wireless como lejanas (con otras LAN)
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/f52febc5-f631-4b5e-b2f2-1cc08430055b)
 
 ## TCP Sockets
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/92d5ff80-4401-4e42-bdd5-6acdcead58ab)
+
