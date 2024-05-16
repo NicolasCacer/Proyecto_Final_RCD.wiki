@@ -47,7 +47,11 @@ Ahora las conexiones tanto wireless como lejanas (con otras LAN)
 ### Red Local
 
 # Funcionalidad servicios
-## HTTP y HTTPS
+## HTTP
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/ebdb9190-6ef4-406f-b4bd-84997e858d17)
+## HTTPS
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/2fc4d74b-261c-4c21-96a1-766c7dd0cdfd)
+
 ## Spanning Tree
 ## IoT remote access
 ## TCP Sockets
