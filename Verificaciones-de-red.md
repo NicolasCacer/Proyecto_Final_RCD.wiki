@@ -57,18 +57,33 @@ Para esta red, se simula, con el protocolo ICMP, la conexión entre los routers 
 
 # Funcionalidad servicios
 ## HTTP
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/6053956e-3f1c-4c08-bcfb-9a8d3fa4b4d0)
+A continuación podemos ver la prueba de que el HTTP estaba siendo usado de manera correcta:
+
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/6053956e-3f1c-4c08-bcfb-9a8d3fa4b4d0)
 
 ## HTTPS
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/3e944946-fd4f-4d7e-b7e9-68586cf3f8b7)
+Este protocolo se comprueba de la misma manera que el anterior (HTTP)
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/3e944946-fd4f-4d7e-b7e9-68586cf3f8b7)
 
 ## Spanning Tree
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/9a0315ee-8d7f-49f5-88c0-4f50adc33c72)
+El Spanning Tree Protocol se confirma al usar el commando _show spanning-tree summary_ en el CLI de cada Switch:
+**MultiLayer Switch**
 
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/fc7cc283-f720-4379-9831-51b4b1e951f4)
+
+**Switch 1**
+
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/62688705-953f-4d22-b86b-632a51e4ceb6)
+
+**Switch 2**
+
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/b927f17b-a8e6-4951-9318-04bff7cec9c1)
+
+ 
 ## IoT remote access
+
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/0b51e896-babc-47cd-b2ba-c08fb1f099bf)
 
 ## TCP Sockets
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/dd1e15bf-a808-45e3-800c-92b3a675a432)
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/13f291a5-8a6b-43e1-aa0a-c087c165b5a6)
 
