@@ -1,5 +1,3 @@
-aca se deben verificar el cumplimiento de los requisitos de red
-
 # Conectividad de redes
 **Aquí encontrarás todas las verificaciones necesarias para comprobar el funcionamiento de la red**
 
