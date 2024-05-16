@@ -67,6 +67,7 @@ Este protocolo se comprueba de la misma manera que el anterior (HTTP)
 
 ## Spanning Tree
 El Spanning Tree Protocol se confirma al usar el commando _show spanning-tree summary_ en el CLI de cada Switch:
+
 **MultiLayer Switch**
 
 > ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/fc7cc283-f720-4379-9831-51b4b1e951f4)
