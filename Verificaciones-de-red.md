@@ -79,11 +79,6 @@ El Spanning Tree Protocol se confirma al usar el commando _show spanning-tree su
 
 > ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/b927f17b-a8e6-4951-9318-04bff7cec9c1)
 
- 
-## IoT remote access
-
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/0b51e896-babc-47cd-b2ba-c08fb1f099bf)
-
 
 ## IoT remote access
 Acá se puede ver el control de acceso que tienen los dispositivos de la LAN SOHO cuando buscan en el web browser www.iot.com y se registran con usuario admin y clave admin.  
