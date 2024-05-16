@@ -87,3 +87,29 @@ El Spanning Tree Protocol se confirma al usar el commando _show spanning-tree su
 ## TCP Sockets
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/dd1e15bf-a808-45e3-800c-92b3a675a432)
 
+# Funcionalidad servicios
+## HTTP
+Se puede observar que el mensaje TCP para HTTP fue exitoso.  
+
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/6053956e-3f1c-4c08-bcfb-9a8d3fa4b4d0)
+
+## HTTPS
+Se puede observar que el mensaje TCP para HTTPS fue exitoso.  
+
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/3e944946-fd4f-4d7e-b7e9-68586cf3f8b7)
+
+## Spanning Tree
+Acá se puede observar el estado del Witch 2, el cual es el que se encuentra bloqueado por el protocolo.  
+
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/9a0315ee-8d7f-49f5-88c0-4f50adc33c72)
+
+## IoT remote access
+Acá se puede ver el control de acceso que tienen los dispositivos de la LAN SOHO cuando buscan en el web browser www.iot.com y se registran con usuario admin y clave admin.  
+
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/0b51e896-babc-47cd-b2ba-c08fb1f099bf)
+
+## TCP Sockets
+Acá se puede ver un ejemplo de lo que se podría apreciar en el smarthphone SOHO que emite los datos al servidor tracker, la cual forma la conexión con sockets y luego en consola imprime la respuesta del servidor a partir del código que se observa a continuación:  
+
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/dd1e15bf-a808-45e3-800c-92b3a675a432)
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/13f291a5-8a6b-43e1-aa0a-c087c165b5a6)
