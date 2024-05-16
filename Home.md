@@ -14,7 +14,7 @@ Se debe realizar la verificación del cumplimiento de cada requisito, y además 
 
 ## Video explicativo
 
-En el siguiente [link](https://www.youtube.com/) se encuentra el video que resume el desarrollo del proyecto final
+En el siguiente [link](https://youtu.be/o0Rx-FKuVC4) se encuentra el video que resume el desarrollo del proyecto final
 
 ## Historial de Actas
 Acta 1 - [Acta de Reunión 1.pdf](https://github.com/NicolasCacer/Proyecto_Final_RCD/files/15327726/Acta.de.Reunion.1.pdf)
