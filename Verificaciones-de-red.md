@@ -51,7 +51,12 @@ En esta red se hizo la verificación de conexión entre servidores entre servido
 ### Red Local
 
 # Funcionalidad servicios
-## HTTP y HTTPS
+## HTTP
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/6053956e-3f1c-4c08-bcfb-9a8d3fa4b4d0)
+
+## HTTPS
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/3e944946-fd4f-4d7e-b7e9-68586cf3f8b7)
+
 ## Spanning Tree
 ## IoT remote access
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/0b51e896-babc-47cd-b2ba-c08fb1f099bf)
