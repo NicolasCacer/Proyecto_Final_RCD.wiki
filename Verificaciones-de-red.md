@@ -49,6 +49,10 @@ En esta red se hizo la verificación de conexión entre servidores entre servido
 
 ## Internet
 ### Red Local
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/f63a8c75-2f51-435a-875e-3e81348f0cd2)
+
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/451cf9d6-6747-40ba-af15-5e486bfed68d)
+
 
 # Funcionalidad servicios
 ## HTTP
