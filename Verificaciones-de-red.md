@@ -54,6 +54,8 @@ En esta red se hizo la verificación de conexión entre servidores entre servido
 ## HTTP y HTTPS
 ## Spanning Tree
 ## IoT remote access
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/0b51e896-babc-47cd-b2ba-c08fb1f099bf)
+
 ## TCP Sockets
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/dd1e15bf-a808-45e3-800c-92b3a675a432)
 
