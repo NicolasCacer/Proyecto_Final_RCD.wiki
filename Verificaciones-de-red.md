@@ -56,4 +56,6 @@ Ahora las conexiones tanto wireless como lejanas (con otras LAN)
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/4bf553a6-a920-4f0f-a821-0b596c2157a5)
 
 ## IoT remote access
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/f52febc5-f631-4b5e-b2f2-1cc08430055b)
+
 ## TCP Sockets
