@@ -63,6 +63,8 @@ Para esta red, se simula, con el protocolo ICMP, la conexión entre los routers 
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/3e944946-fd4f-4d7e-b7e9-68586cf3f8b7)
 
 ## Spanning Tree
+![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/9a0315ee-8d7f-49f5-88c0-4f50adc33c72)
+
 ## IoT remote access
 ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/0b51e896-babc-47cd-b2ba-c08fb1f099bf)
 
