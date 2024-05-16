@@ -41,23 +41,17 @@ Ahora las conexiones tanto wireless como lejanas (con otras LAN)
 
 
 ## Servidores
+En esta red se hizo la verificación de conexión entre servidores entre servidor -- router.
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/db5ee0e7-d539-462d-84f2-89d826d8951e)
 
+> ![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/98198487/1226fbff-4909-4801-bcbb-1ab803f01387)
+  
 
 ## Internet
 ### Red Local
 
 # Funcionalidad servicios
-## HTTP
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/ebdb9190-6ef4-406f-b4bd-84997e858d17)
-## HTTPS
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/2fc4d74b-261c-4c21-96a1-766c7dd0cdfd)
-
+## HTTP y HTTPS
 ## Spanning Tree
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/4bf553a6-a920-4f0f-a821-0b596c2157a5)
-
 ## IoT remote access
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/f52febc5-f631-4b5e-b2f2-1cc08430055b)
-
 ## TCP Sockets
-![image](https://github.com/NicolasCacer/Proyecto_Final_RCD/assets/150860096/92d5ff80-4401-4e42-bdd5-6acdcead58ab)
-
